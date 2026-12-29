@@ -1,0 +1,614 @@
+{
+  "catalog": {
+    "uuid": "2af04264-2750-57db-9a5e-406fb9ee68ec",
+    "metadata": {
+      "title": "NERC CIP-002-8 \u2014 Cyber Security - BES Cyber System Categorization",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "CIP-002-8",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip/cip-002-8"
+        },
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-002-8.pdf"
+        },
+        {
+          "name": "source-sha256",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "2a3983d738128bf39ca933de6b910bd9747a23a5df8e47bc3f7246cc6ac3a83c"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-002-8",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - BES Cyber System Categorization",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-002-8"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Subject to Future Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "07/01/2028"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-002-8_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To identify and categorize BES Cyber Systems (BCS) and their associated BES Cyber Assets (BCA) for the application of cyber security requirements commensurate with the adverse impact that loss, compromise, or misuse of those BCS could have on the reliable operation of the Bulk Electric System (BES). Identification and categorization of BCS support appropriate protection against compromises that could lead to misoperation or instability in the BES."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-002-8-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "High"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-002-8-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement a process that considers each of the following assets for purposes of Parts 1.1 through 1.3: i. Control Centers and backup Control Centers; ii. Transmission stations and substations; iii. Generation resources; iv. Systems and facilities critical to system restoration, including Blackstart Resources and Cranking Paths and initial switching requirements; v. RAS that support the reliable operation of the BES; and vi. For Distribution Providers, Protection Systems specified in Applicability section 4.2.1 above.",
+                "parts": [
+                  {
+                    "id": "cip-002-8-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      }
+                    ],
+                    "prose": "Identify each of the high impact BCS according to Attachment 1, Section 1, if any, at each asset;"
+                  },
+                  {
+                    "id": "cip-002-8-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      }
+                    ],
+                    "prose": "Identify each of the medium impact BCS according to Attachment 1, Section 2, if any, at each asset; and"
+                  },
+                  {
+                    "id": "cip-002-8-r1_smt.1-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.3"
+                      }
+                    ],
+                    "prose": "Identify each asset that contains a low impact BCS according to Attachment 1, Section 3, if any (a discrete list of low impact BCS is not required)."
+                  }
+                ]
+              },
+              {
+                "id": "cip-002-8-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Acceptable evidence includes, but is not limited to, dated electronic or physical lists required by Requirement R1."
+              }
+            ]
+          },
+          {
+            "id": "cip-002-8-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-002-8-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall:",
+                "parts": [
+                  {
+                    "id": "cip-002-8-r2_smt.2-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.1"
+                      }
+                    ],
+                    "prose": "Review the identifications in Requirement R1 and its parts (and update them if there are changes identified) at least once every 15 calendar months, even if it has no identified items in Requirement R1, and"
+                  },
+                  {
+                    "id": "cip-002-8-r2_smt.2-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.2"
+                      }
+                    ],
+                    "prose": "Have its CIP Senior Manager or delegate approve the identifications required by Requirement R1 at least once every 15 calendar months, even if it has no identified items in Requirement R1."
+                  }
+                ]
+              },
+              {
+                "id": "cip-002-8-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Acceptable evidence includes, but is not limited to, electronic or physical dated records to demonstrate that the Responsible Entity has reviewed and updated, where necessary, the identifications required in Requirement R1 and its parts, and has had its CIP Senior Manager or delegate approve the identifications required in Requirement R1 and its parts at least once every 15 calendar months, even if it has none identified in Requirement R1 and its parts, as required by Requirement R2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cip-002-8-criteria",
+        "class": "NERC-CIP-Impact-Rating-Criteria",
+        "title": "Attachment 1",
+        "props": [
+          {
+            "name": "label",
+            "value": "Attachment 1"
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-002-8-criteria-s1",
+            "class": "NERC-CIP-Impact-Rating-Section",
+            "title": "1. High impact rating",
+            "props": [
+              {
+                "name": "label",
+                "value": "Section 1"
+              },
+              {
+                "name": "impact-level",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "High"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-002-8-criteria-s1_overview",
+                "name": "overview",
+                "prose": "Each BCS used by and located at any of the following:"
+              },
+              {
+                "id": "cip-002-8-criteria-s1_c1-1",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "1.1"
+                  }
+                ],
+                "prose": "For Reliability Coordinators, each Control Center or backup Control Center used to perform the reliability tasks of the Reliability Coordinator."
+              },
+              {
+                "id": "cip-002-8-criteria-s1_c1-2",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "1.2"
+                  }
+                ],
+                "prose": "For Balancing Authorities, each Control Center or backup Control Center used to perform the reliability tasks of the Balancing Authority for: 1) generation equal to or greater than an aggregate of 3000 MW in a single Interconnection, or 2) one or more of the assets that meet criterion 2.3, 2.6, or 2.9."
+              },
+              {
+                "id": "cip-002-8-criteria-s1_c1-3",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "1.3"
+                  }
+                ],
+                "prose": "For Transmission Operators and Transmission Owners, each Control Center or backup Control Center for one or more of the assets that meet criterion 2.2, 2.4, 2.5, 2.7, 2.8, 2.9, or 2.10."
+              },
+              {
+                "id": "cip-002-8-criteria-s1_c1-4",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "1.4"
+                  }
+                ],
+                "prose": "For Generator Operators, each Control Center or backup Control Center used to perform the reliability tasks of the Generator Operator for one or more of the assets that meet criterion 2.1, 2.3, 2.6, or 2.9."
+              }
+            ]
+          },
+          {
+            "id": "cip-002-8-criteria-s2",
+            "class": "NERC-CIP-Impact-Rating-Section",
+            "title": "2. Medium impact rating",
+            "props": [
+              {
+                "name": "label",
+                "value": "Section 2"
+              },
+              {
+                "name": "impact-level",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-002-8-criteria-s2_overview",
+                "name": "overview",
+                "prose": "Each BCS, not included in Section 1 above, associated with any of the following:"
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-1",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.1"
+                  }
+                ],
+                "prose": "Commissioned generation, by each group of generating units at a single plant location, with an aggregate highest rated net Real Power capability of the preceding 12 calendar months equal to or exceeding 1500 MW in a single Interconnection. For each group of generating units, the only BCS that meet this criterion are each discrete shared BCS that could, within 15 minutes, adversely impact the reliable operation of any combination of units that in aggregate equal or exceed 1500 MW in a single Interconnection."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-2",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.2"
+                  }
+                ],
+                "prose": "Each BES reactive resource or group of resources at a single location (excluding generation Facilities) with an aggregate maximum Reactive Power nameplate rating of 1000 MVAR or greater (excluding those at generation Facilities). The only BCS that meet this criterion are each discrete shared BCS that could, within 15 minutes, adversely impact the reliable operation of any combination of resources that in aggregate equal or exceed 1000 MVAR."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-3",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.3"
+                  }
+                ],
+                "prose": "Each generation Facility that its Planning Coordinator or Transmission Planner designates, and informs the Generator Owner or Generator Operator, as necessary to avoid an Adverse Reliability Impact in the planning horizon of more than one year."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-4",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.4"
+                  }
+                ],
+                "prose": "Transmission Facilities operated at 500 kV or higher. For the purpose of this criterion, the collector bus for a generation plant is not considered a Transmission Facility, but is part of the generation interconnection Facility."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-5",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.5"
+                  }
+                ],
+                "prose": "Transmission Facilities that are operating between 200 kV and 499 kV at a single station or substation, where the station or substation is connected at 200 kV or higher voltages to three or more other Transmission stations or substations and has an \"aggregate weighted Page 10 of 12 Attachment 1 value\" exceeding 3000 according to the table below. The \"aggregate weighted value\" for a single station or substation is determined by summing the \"weight value per line\" shown in the table below for each incoming and each outgoing BES Transmission Line that is connected to another Transmission station or substation. For the purpose of this criterion, the collector bus for a generation plant is not considered a Transmission Facility, but is part of the generation interconnection Facility. Voltage Value of a Line Weight Value per Line less than 200 kV (not applicable) (not applicable) 200 kV to 299 kV 700 300 kV to 499 kV 1300 500 kV and above 0 (N/A)"
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-6",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.6"
+                  }
+                ],
+                "prose": "Generation at a single plant location or Transmission Facilities at a single station or substation location that are identified by its Reliability Coordinator, Planning Coordinator, or Transmission Planner as critical to the derivation of Interconnection Reliability Operating Limits (IROLs) and their associated contingencies."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-7",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.7"
+                  }
+                ],
+                "prose": "Transmission Facilities identified as essential to meeting Nuclear Plant Interface Requirements."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-8",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.8"
+                  }
+                ],
+                "prose": "Transmission Facilities, including generation interconnection Facilities, providing the generation interconnection required to connect generator output to the Transmission Systems that, if destroyed, degraded, misused, or otherwise rendered unavailable, would result in the loss of the generation Facilities identified by any Generator Owner as a result of its application of Attachment 1, criterion 2.1 or 2.3."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-9",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.9"
+                  }
+                ],
+                "prose": "Each RAS or automated switching System that operates BES Elements, that, if destroyed, degraded, misused, or otherwise rendered unavailable, would cause one or more IROLs violations for failure to operate as designed or cause a reduction in one or more IROLs if destroyed, degraded, misused, or otherwise rendered unavailable."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-10",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.10"
+                  }
+                ],
+                "prose": "Each system or group of Elements that performs automatic Load shedding under a common control system, without human operator initiation, of 300 MW or more implementing UVLS or UFLS under a load shedding program that is subject to one or more requirements in a NERC or regional reliability standard."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-11",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.11"
+                  }
+                ],
+                "prose": "For Generator Operators, each Control Center or backup Control Center used to perform the reliability tasks of the Generator Operator for an aggregate highest rated net Real Power capability of the preceding 12 calendar months equal to or exceeding 1500 MW in a single Interconnection."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-12",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.12"
+                  }
+                ],
+                "prose": "For Transmission Operators and Transmission Owners, each Control Center or backup Control Center with an \"aggregate weighted value\" exceeding 6000 according to the table below and subject to the listed exclusion. The \"aggregate weighted value\" for a Control Center or backup Control Center is determined by summing the \"weight value per BES Transmission Line,\" shown in the table below, for lines that are monitored and controlled by the Control Center or backup Control Center. Include each BES Transmission Line that is connected between two or more Transmission stations or substations. Page 11 of 12 Attachment 1 Voltage Value of a BES Weight Value per BES Transmission Line Transmission Line <100 kV 100 100 kV to 199 kV 250 200 kV to 299 kV 700 300 kV to 499 kV 1300 500 kV and above 0 (N/A) Exclusion: Provided that the \"aggregate weighted value\" calculated according to the table above is less than 12000, a Transmission Operator or a Transmission Owner may exclude the BES Transmission Lines that are contained in a single group of contiguous Elements from their \"aggregate weighted value\" calculation, where a group of contiguous Elements is defined as: * a group of contiguous Elements emanating from multiple points of connection at 69 kV or higher; * that are operated at less than 300 kV; and * where the gross export does not exceed 75 MWh during non-Energy Emergency Alert conditions. The gross export is based on the hourly integrated values of the preceding 12 calendar months."
+              },
+              {
+                "id": "cip-002-8-criteria-s2_c2-13",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "2.13"
+                  }
+                ],
+                "prose": "For Balancing Authorities, each Control Center or backup Control Center used to perform the reliability tasks of the Balancing Authority for generation equal to or greater than an aggregate of 1500 MW in a single Interconnection."
+              }
+            ]
+          },
+          {
+            "id": "cip-002-8-criteria-s3",
+            "class": "NERC-CIP-Impact-Rating-Section",
+            "title": "3. Low impact rating",
+            "props": [
+              {
+                "name": "label",
+                "value": "Section 3"
+              },
+              {
+                "name": "impact-level",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Low"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-002-8-criteria-s3_overview",
+                "name": "overview",
+                "prose": "BCS not included in Sections 1 or 2 above that are associated with any of the following assets and that meet the applicability qualifications in Section 4 - Applicability, part 4.2 - Facilities, of this standard:"
+              },
+              {
+                "id": "cip-002-8-criteria-s3_c3-1",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "3.1"
+                  }
+                ],
+                "prose": "Control Centers and backup Control Centers."
+              },
+              {
+                "id": "cip-002-8-criteria-s3_c3-2",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "3.2"
+                  }
+                ],
+                "prose": "Transmission stations and substations."
+              },
+              {
+                "id": "cip-002-8-criteria-s3_c3-3",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "3.3"
+                  }
+                ],
+                "prose": "Generation resources."
+              },
+              {
+                "id": "cip-002-8-criteria-s3_c3-4",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "3.4"
+                  }
+                ],
+                "prose": "Systems and facilities critical to system restoration, including Blackstart Resources and Cranking Paths and initial switching requirements."
+              },
+              {
+                "id": "cip-002-8-criteria-s3_c3-5",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "3.5"
+                  }
+                ],
+                "prose": "RAS that support the reliable operation of the BES."
+              },
+              {
+                "id": "cip-002-8-criteria-s3_c3-6",
+                "name": "criterion",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "3.6"
+                  }
+                ],
+                "prose": "For Distribution Providers, Protection Systems specified in Applicability section 4.2.1 above. Page 12 of 12"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "f5437a49-1344-5a9f-a5c0-36baff916a13",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "2a3983d738128bf39ca933de6b910bd9747a23a5df8e47bc3f7246cc6ac3a83c"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-002-8.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "6f4316e8-4978-5a0e-99f5-cba18e8a1b44",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "00f58f1011c946e5ed92ee052b730e8e3045324c4129f6ca3408a5cfedccf93e"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2021-03/2021-03_implementation_plan_fb_111324.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "25ead45b-1a1c-5ca4-9ae8-2c3f9ca4af04",
+          "title": "Technical Rationale",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "144e4ac2cff50608ccd53d52cebcf8fbe6f97b2e7423fed252c03e085562c854"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2021-03/2021-03_technical_rationale_fb_111324.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

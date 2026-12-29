@@ -1,0 +1,356 @@
+{
+  "catalog": {
+    "uuid": "f2b38336-55ff-57a0-a38c-f1f0ab57014f",
+    "metadata": {
+      "title": "NERC CIP-011-3 \u2014 Profile",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip"
+        },
+        {
+          "name": "resolved-from",
+          "value": "catalog-cip-011-3.json"
+        },
+        {
+          "name": "resolution-type",
+          "value": "profile-resolution"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-011-3",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Information Protection",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-011-3"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Mandatory Subject to Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "01/01/2024"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-011-3_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To prevent unauthorized access to BES Cyber System Information (BCSI) by specifying information protection requirements in support of protecting BES Cyber Systems against compromise that could lead to misoperation or instability in the Bulk Electric System (BES)."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-011-3-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-011-3-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented information protection program(s) for BES Cyber System Information (BCSI) pertaining to \"Applicable Systems\" identified in CIP-011-3 Table R1 - Information Protection Program that collectively includes each of the applicable requirement parts in CIP-011-3 Table R1 - Information Protection Program. .",
+                "parts": [
+                  {
+                    "id": "cip-011-3-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; and 2. PACS Medium Impact BES Cyber Systems and their associated: 1. EACMS; and 2. PACS"
+                      }
+                    ],
+                    "prose": "Method(s) to identify BCSI.",
+                    "parts": [
+                      {
+                        "id": "cip-011-3-r1_smt.1-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of acceptable evidence may include, but are not limited to, the following: \u2022 Documented method(s) to identify BCSI from the entity\u2019s information protection program; or \u2022 Indications on information (e.g., labels or classification) that identify BCSI as designated in the entity\u2019s information protection program; or \u2022 Training materials that provide personnel with sufficient knowledge to identify BCSI; or \u2022 Storage locations identified for housing BCSI in the entity\u2019s information protection program."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-011-3-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; and 2. PACS Medium Impact BES Cyber Systems and their associated: 1. EACMS; and 2. PACS"
+                      }
+                    ],
+                    "prose": "Method(s) to protect and securely handle BCSI to mitigate risks of compromising confidentiality.",
+                    "parts": [
+                      {
+                        "id": "cip-011-3-r1_smt.1-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence for on-premise BCSI may include, but are not limited to, the following: \u2022 Procedures for protecting and securely handling, which include topics such as storage, security during transit, and use of BCSI; or \u2022 Records indicating that BCSI is handled in a manner consistent with the entity\u2019s documented procedure(s). Examples of evidence for off-premise BCSI may include, but are not limited to, the following: \u2022 Implementation of electronic technical method(s) to protect electronic BCSI (e.g., data masking, encryption, hashing, tokenization, cipher, electronic key management); or \u2022 Implementation of physical technical method(s) to protect physical BCSI (e.g., physical lock and key management, physical badge management, biometrics, alarm system); or"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-011-3-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Evidence for the information protection program must include the applicable requirement parts in CIP-011-3 Table R1 - Information Protection Program and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-011-3-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-011-3-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) that collectively include the applicable requirement parts in CIP-011-3 Table R2 - BES Cyber Asset Reuse and Disposal. .",
+                "parts": [
+                  {
+                    "id": "cip-011-3-r2_smt.2-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Prior to the release for reuse of applicable Cyber Assets that contain BCSI (except for reuse within other systems identified in the \u201cApplicable Systems\u201d column), the Responsible Entity shall take action to prevent the unauthorized retrieval of BCSI from the Cyber Asset data storage media.",
+                    "parts": [
+                      {
+                        "id": "cip-011-3-r2_smt.2-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of acceptable evidence may include, but are not limited to, the following: \u2022 Records tracking sanitization actions taken to prevent unauthorized retrieval of BCSI such as clearing, purging, or destroying; or \u2022 Records tracking actions such as encrypting, retaining in the Physical Security Perimeter or other methods used to prevent unauthorized retrieval of BCSI."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-011-3-r2_smt.2-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Prior to the disposal of applicable Cyber Assets that contain BCSI, the Responsible Entity shall take action to prevent the unauthorized retrieval of BCSI from the Cyber Asset or destroy the data storage media.",
+                    "parts": [
+                      {
+                        "id": "cip-011-3-r2_smt.2-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of acceptable evidence may include, but are not limited to, the following: \u2022 Records that indicate that data storage media was destroyed prior to the disposal of an applicable Cyber Asset; or \u2022 Records of actions taken to prevent unauthorized retrieval of BCSI prior to the disposal of an applicable Cyber Asset."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-011-3-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Evidence must include each of the applicable documented processes that collectively include each of the applicable requirement parts in CIP-011-3 Table R2 - BES Cyber Asset Reuse and Disposal and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "0b90c7b1-1f70-5a80-9880-484b7ec32809",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "7eb7264737015d7330d145346ab13351331b03811fbc34829a0f6ad9fda92f8c"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-011-3.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "1082cad1-f6b1-549f-8775-a5e3824203c5",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "1b7f722db067992986b80022992911fabc34c223fc1c7ada57b081f3ecdadf39"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/2019-02_bcsi_implementation_plan_06022021.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "6a4ad77a-0ae9-5047-932e-bae3c96a4833",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "2b40035b25c8b010cd8580a74807aabaa169a097347c4a79407ff4f6dc5eb460"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-011-3_2022_v1.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "c986c958-c42f-5d7b-855d-8573c6e0b4ca",
+          "title": "Compliance Guidance",
+          "props": [
+            {
+              "name": "type",
+              "value": "compliance-guidance"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "a5a234536873b03926aa0f1ef683cfda59aad54745545ac201d7dc56b289eb3d"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/compliance-guidance/implementation/cip-004-7-r6-and-cip-011-3-r1---cloud-solutions-for-bcsi-rstc.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "7e5a8669-28c4-5f46-af82-f9edc43a7c62",
+          "title": "Technical Rationale",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "c81107ef040156565779956ca2c990f4d98dc14a1051457dfb84e80f0c5eb7bd"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/2019-02_cip-011-x_technical_rationale_clean_06022021.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

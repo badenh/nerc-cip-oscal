@@ -1,0 +1,951 @@
+{
+  "catalog": {
+    "uuid": "9f645f33-ef3d-54b1-a57a-84e6908359f8",
+    "metadata": {
+      "title": "NERC CIP-003-10 \u2014 Cyber Security - Security Management Controls",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "CIP-003-10",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip/cip-003-10"
+        },
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-003-10.pdf"
+        },
+        {
+          "name": "source-sha256",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "0a1be556b902474dc2f80441265a8e2c9f820f58cff86af70b0d952037347462"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-003-10",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Security Management Controls",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-003-10"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Subject to Future Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "07/01/2028"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-003-10_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To specify consistent and sustainable security management controls that establish responsibility and accountability to protect BES Cyber Systems (BCS) against compromise that could lead to misoperation or instability in the Bulk Electric System (BES)."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-003-10-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-003-10-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall review and obtain CIP Senior Manager approval at least once every 15 calendar months for one or more documented cyber security policies that collectively address the following topics:",
+                "parts": [
+                  {
+                    "id": "cip-003-10-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      }
+                    ],
+                    "prose": "For its high impact and medium impact BCS, if any:",
+                    "parts": [
+                      {
+                        "id": "cip-003-10-r1_smt.1-1-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1.1"
+                          }
+                        ],
+                        "prose": "Personnel and training (CIP-004);"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-1-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1.2"
+                          }
+                        ],
+                        "prose": "Electronic Security Perimeters (CIP-005) including Interactive Remote Access;"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-1-3",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1.3"
+                          }
+                        ],
+                        "prose": "Physical security of BCS (CIP-006);"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-1-4",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1.4"
+                          }
+                        ],
+                        "prose": "System security management (CIP-007);"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-1-5",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1.5"
+                          }
+                        ],
+                        "prose": "Incident reporting and response planning (CIP-008);"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-1-6",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1.6"
+                          }
+                        ],
+                        "prose": "Recovery plans for BCS (CIP-009);"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-1-7",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1.7"
+                          }
+                        ],
+                        "prose": "Configuration change management and vulnerability assessments (CIP- 010);"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-1-8",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1.8"
+                          }
+                        ],
+                        "prose": "Information protection (CIP-011); and"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-1-9",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1.9"
+                          }
+                        ],
+                        "prose": "Declaring and responding to CIP Exceptional Circumstances."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-003-10-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      }
+                    ],
+                    "prose": "For its assets identified in CIP-002 containing low impact BCS, if any:",
+                    "parts": [
+                      {
+                        "id": "cip-003-10-r1_smt.1-2-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.1"
+                          }
+                        ],
+                        "prose": "Cyber security awareness;"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-2-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.2"
+                          }
+                        ],
+                        "prose": "Physical security controls;"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-2-3",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.3"
+                          }
+                        ],
+                        "prose": "Electronic access controls;"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-2-4",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.4"
+                          }
+                        ],
+                        "prose": "Cyber Security Incident response;"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-2-5",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.5"
+                          }
+                        ],
+                        "prose": "Transient Cyber Assets (TCA) and Removable Media malicious code risk mitigation;"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-2-6",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.6"
+                          }
+                        ],
+                        "prose": "Vendor electronic remote access security controls; and"
+                      },
+                      {
+                        "id": "cip-003-10-r1_smt.1-2-7",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.7"
+                          }
+                        ],
+                        "prose": "Declaring and responding to CIP Exceptional Circumstances."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-003-10-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Examples of evidence may include, but are not limited to, policy documents; revision history, records of review, or workflow evidence from a document management system that indicate review of each cyber security policy at least once every 15 calendar months; and documented approval by the CIP Senior Manager for each cyber security policy."
+              }
+            ]
+          },
+          {
+            "id": "cip-003-10-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-003-10-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity with at least one asset identified in CIP-002 containing low impact BCS shall implement one or more documented cyber security plan(s) for its low impact BCS, and Shared Cyber Infrastructure (SCI) that supports a low impact BCS, that include the sections in Attachment 1. Note: An inventory, list, or discrete identification of low impact BCS or their BES Cyber Assets (BCA) is not required. Lists of authorized users are not required."
+              },
+              {
+                "id": "cip-003-10-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Evidence shall include each of the documented cyber security plan(s) that collectively include each of the sections in Attachment 1 and additional evidence to demonstrate implementation of the cyber security plan(s). Additional examples of evidence per section are located in Attachment 2."
+              }
+            ],
+            "controls": [
+              {
+                "id": "cip-003-10-r2-att1-s1",
+                "class": "NERC-CIP-Attachment-Section",
+                "title": "Cyber Security Awareness",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "Attachment 1 Section 1"
+                  },
+                  {
+                    "name": "source",
+                    "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                    "value": "Attachment 1"
+                  }
+                ],
+                "parts": [
+                  {
+                    "id": "cip-003-10-r2-att1-s1_smt",
+                    "name": "statement",
+                    "prose": "Each Responsible Entity shall reinforce, at least once every 15 calendar months, cyber security practices (which may include associated physical security practices)."
+                  },
+                  {
+                    "id": "cip-003-10-r2-att1-s1_measure",
+                    "name": "assessment-objective",
+                    "props": [
+                      {
+                        "name": "source",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Attachment 2"
+                      }
+                    ],
+                    "title": "Cyber Security Awareness",
+                    "prose": "An example of evidence for Section 1 may include, but is not limited to, documentation that the reinforcement of cyber security practices occurred at least once every 15 calendar months. The evidence could be documentation through one or more of the following methods: * Direct communications (for example, e-mails, memos, or computer-based training); * Indirect communications (for example, posters, intranet, or brochures); or * Management support and reinforcement (for example, presentations or meetings)."
+                  }
+                ]
+              },
+              {
+                "id": "cip-003-10-r2-att1-s2",
+                "class": "NERC-CIP-Attachment-Section",
+                "title": "Physical Security Controls",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "Attachment 1 Section 2"
+                  },
+                  {
+                    "name": "source",
+                    "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                    "value": "Attachment 1"
+                  }
+                ],
+                "parts": [
+                  {
+                    "id": "cip-003-10-r2-att1-s2_smt",
+                    "name": "statement",
+                    "prose": "Each Responsible Entity shall control physical access, based on need as determined by the Responsible Entity, to (1) the asset or the locations of the low impact BCS within the asset, and (2) the Cyber Asset(s) or VCA, as specified by the Responsible Entity, that provide electronic access control(s) implemented for Section 3.1, if any."
+                  },
+                  {
+                    "id": "cip-003-10-r2-att1-s2_measure",
+                    "name": "assessment-objective",
+                    "props": [
+                      {
+                        "name": "source",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Attachment 2"
+                      }
+                    ],
+                    "title": "Physical Security Controls",
+                    "prose": "Examples of evidence for Section 2 may include, but are not limited to: * Documentation of the selected access control(s) (e.g., card key, locks, perimeter controls), monitoring controls (e.g., alarm systems, human observation), or other operational, procedural, or technical physical security controls that control physical access to both: a. The asset, if any, or the locations of the low impact BCS within the asset; and b. The Cyber System(s) specified by the Responsible Entity that provide(s) electronic access controls implemented for Attachment 1, Section 3.1, if any."
+                  }
+                ]
+              },
+              {
+                "id": "cip-003-10-r2-att1-s3",
+                "class": "NERC-CIP-Attachment-Section",
+                "title": "Electronic Access Controls",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "Attachment 1 Section 3"
+                  },
+                  {
+                    "name": "source",
+                    "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                    "value": "Attachment 1"
+                  }
+                ],
+                "parts": [
+                  {
+                    "id": "cip-003-10-r2-att1-s3_smt",
+                    "name": "statement",
+                    "prose": "For each asset containing low impact BES Cyber System(s) identified pursuant to CIP-002, the Responsible Entity shall implement electronic access controls to:",
+                    "parts": [
+                      {
+                        "id": "cip-003-10-r2-att1-s3_smt.3-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "3.1"
+                          }
+                        ],
+                        "prose": "Permit only necessary inbound and outbound electronic access as determined by the Responsible Entity for any communications that are: i. Between: * a low impact BCS; or * An SCI that supports a low impact BCS and a Cyber System(s) outside the asset containing: * the low impact BCS(s); or * the SCI that supports a low impact BCS; ii. using a routable protocol when entering or leaving the asset containing the low impact BCS or SCI that supports a low impact BCS; and iii. not used for time-sensitive communications of Protection Systems."
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s3_smt.3-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "3.2"
+                          }
+                        ],
+                        "prose": "Authenticate all Dial-up Connectivity, if any, that provides access to low impact BCS or SCI that supports a low impact BCS, per system capability."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-003-10-r2-att1-s3_measure",
+                    "name": "assessment-objective",
+                    "props": [
+                      {
+                        "name": "source",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Attachment 2"
+                      }
+                    ],
+                    "title": "Electronic Access Controls",
+                    "prose": "Examples of evidence for Section 3 may include, but are not limited to: 1. Documentation showing that at each asset or group of assets, the routable protocol communication as outlined in Section 3 is restricted by electronic access controls to permit only inbound and outbound electronic access that the Responsible Entity deems necessary, except where an entity provides rationale that communications are used for time-sensitive communications of Protection Systems. Examples of such documentation may include, but are not limited to representative diagrams that illustrate control of inbound and outbound communication(s) or lists of implemented electronic access controls (e.g., access control lists restricting IP addresses, ports, or services; implementing unidirectional gateways). 2. Documentation of authentication for Dial-up Connectivity (e.g., dial out only to a preprogrammed number to deliver data, dial-back modems, modems that must be remotely controlled by the control center or control room, or access control on the BCS)."
+                  }
+                ]
+              },
+              {
+                "id": "cip-003-10-r2-att1-s4",
+                "class": "NERC-CIP-Attachment-Section",
+                "title": "Cyber Security Incident Response",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "Attachment 1 Section 4"
+                  },
+                  {
+                    "name": "source",
+                    "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                    "value": "Attachment 1"
+                  }
+                ],
+                "parts": [
+                  {
+                    "id": "cip-003-10-r2-att1-s4_smt",
+                    "name": "statement",
+                    "prose": "Each Responsible Entity shall have one or more Cyber Security Incident response plan(s), either by asset or group of assets, which shall include:",
+                    "parts": [
+                      {
+                        "id": "cip-003-10-r2-att1-s4_smt.4-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "4.1"
+                          }
+                        ],
+                        "prose": "Identification, classification, and response to Cyber Security Incidents; Page 16 of 22 Attachment 1"
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s4_smt.4-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "4.2"
+                          }
+                        ],
+                        "prose": "Determination of whether an identified Cyber Security Incident is a Reportable Cyber Security Incident and subsequent notification to the Electricity Information Sharing and Analysis Center (E-ISAC), unless prohibited by law;"
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s4_smt.4-3",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "4.3"
+                          }
+                        ],
+                        "prose": "Identification of the roles and responsibilities for Cyber Security Incident response by groups or individuals;"
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s4_smt.4-4",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "4.4"
+                          }
+                        ],
+                        "prose": "Incident handling for Cyber Security Incidents;"
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s4_smt.4-5",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "4.5"
+                          }
+                        ],
+                        "prose": "Testing the Cyber Security Incident response plan(s) at least once every 36 calendar months by: (1) responding to an actual Reportable Cyber Security Incident; (2) using a drill or tabletop exercise of a Reportable Cyber Security Incident; or (3) using an operational exercise of a Reportable Cyber Security Incident; and"
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s4_smt.4-6",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "4.6"
+                          }
+                        ],
+                        "prose": "Updating the Cyber Security Incident response plan(s), if needed, within 180 calendar days after completion of a Cyber Security Incident response plan(s) test or actual Reportable Cyber Security Incident."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-003-10-r2-att1-s4_measure",
+                    "name": "assessment-objective",
+                    "props": [
+                      {
+                        "name": "source",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Attachment 2"
+                      }
+                    ],
+                    "title": "Cyber Security Incident Response",
+                    "prose": "An example of evidence for Section 4 may include, but is not limited to, dated documentation, such as policies, procedures, or process Page 19 of 22 documents of one or more Cyber Security Incident response plan(s) developed either by asset or group of assets that include the following processes: 1. to identify, classify, and respond to Cyber Security Incidents; to determine whether an identified Cyber Security Incident is a Reportable Cyber Security Incident and for notifying the Electricity Information Sharing and Analysis Center (E-ISAC); 2. to identify and document the roles and responsibilities for Cyber Security Incident response by groups or individuals (e.g., initiating, documenting, monitoring, reporting, etc.); 3. for incident handling of a Cyber Security Incident (e.g., containment, eradication, or recovery/incident resolution); 4. for testing the plan(s) along with the dated documentation that a test has been completed at least once every 36 calendar months; and 5. to update, as needed, Cyber Security Incident response plan(s) within 180 calendar days after completion of a test or actual Reportable Cyber Security Incident."
+                  }
+                ]
+              },
+              {
+                "id": "cip-003-10-r2-att1-s5",
+                "class": "NERC-CIP-Attachment-Section",
+                "title": "TCA and Removable Media Malicious Code Risk Mitigation",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "Attachment 1 Section 5"
+                  },
+                  {
+                    "name": "source",
+                    "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                    "value": "Attachment 1"
+                  }
+                ],
+                "parts": [
+                  {
+                    "id": "cip-003-10-r2-att1-s5_smt",
+                    "name": "statement",
+                    "prose": "Each Responsible Entity shall implement, except under CIP Exceptional Circumstances, one or more plan(s) to achieve the objective of mitigating the risk of the introduction of malicious code to low impact BCS, through the use of TCA or Removable Media. The plan(s) shall include:",
+                    "parts": [
+                      {
+                        "id": "cip-003-10-r2-att1-s5_smt.5-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "5.1"
+                          }
+                        ],
+                        "prose": "For TCA managed by the Responsible Entity, if any, the use of one or a combination of the following in an ongoing or on-demand manner (per TCA capability): * Antivirus software, including manual or managed updates of signatures or patterns; * Application whitelisting; or * Other method(s) to mitigate the introduction of malicious code."
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s5_smt.5-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "5.2"
+                          }
+                        ],
+                        "prose": "For TCA managed by a party other than the Responsible Entity, if any:",
+                        "parts": [
+                          {
+                            "id": "cip-003-10-r2-att1-s5_smt.5-2.5-2-1",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "5.2.1"
+                              }
+                            ],
+                            "prose": "Use one or a combination of the following prior to connecting (per TCA capability): * Review of antivirus update level; * Review of antivirus update process used by the party; * Review of application whitelisting used by the party; * Review of system hardening used by the party; or * Review of other method(s) to mitigate the risk of introduction of malicious code. Page 17 of 22 Attachment 1"
+                          },
+                          {
+                            "id": "cip-003-10-r2-att1-s5_smt.5-2.5-2-2",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "5.2.2"
+                              }
+                            ],
+                            "prose": "For any method used pursuant to 5.2.1, Responsible Entities shall determine whether any additional mitigation actions are necessary and implement such actions prior to connecting the TCA."
+                          }
+                        ]
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s5_smt.5-3",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "5.3"
+                          }
+                        ],
+                        "prose": "For Removable Media, the use of each of the following:",
+                        "parts": [
+                          {
+                            "id": "cip-003-10-r2-att1-s5_smt.5-3.5-3-1",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "5.3.1"
+                              }
+                            ],
+                            "prose": "Method(s) to detect malicious code on Removable Media using a Cyber Asset or VCA other than a BCS or SCI that supports a low impact BCS; and"
+                          },
+                          {
+                            "id": "cip-003-10-r2-att1-s5_smt.5-3.5-3-2",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "5.3.2"
+                              }
+                            ],
+                            "prose": "Mitigation of the threat of detected malicious code on the Removable Media prior to connecting Removable Media to a low impact BCS or SCI that supports a low impact BCS."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-003-10-r2-att1-s5_measure",
+                    "name": "assessment-objective",
+                    "props": [
+                      {
+                        "name": "source",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Attachment 2"
+                      }
+                    ],
+                    "title": "TCA and Removable Media Malicious Code Risk Mitigation",
+                    "prose": "1. Examples of evidence for Section 5.1 may include, but are not limited to, documentation of the method(s) used to mitigate the introduction of malicious code such as antivirus software and processes for managing signature or pattern updates, application whitelisting practices, processes to restrict communication, or other method(s) to mitigate the introduction of malicious code. If a TCA does not have the capability to use method(s) that mitigate the introduction of malicious code, evidence may include documentation by the vendor or Responsible Entity that identifies that the TCA does not have the capability. 2. Examples of evidence for Section 5.2.1 may include, but are not limited to, documentation from change management systems, electronic mail or procedures that document a review of the installed antivirus update level; memoranda, electronic mail, system documentation, policies or contracts from the party other than the Responsible Entity that identify the antivirus update process, the use of application whitelisting, use of system hardening performed by the party other than the Responsible Entity; evidence from change management systems, electronic mail or contracts that identifies the Responsible Entity's acceptance that the practices of the party other than the Responsible Entity are acceptable; or documentation of other method(s) to mitigate malicious code for TCA managed by a party other than the Responsible Entity. If a TCA does not have the capability to use method(s) that mitigate the introduction of malicious code, evidence may include documentation by the Responsible Entity or the party other than the Responsible Entity that identifies that the TCA does not have the capability. Page 20 of 22 Attachment 2 Examples of evidence for Attachment 1, Section 5.2.2 may include, but are not limited to, documentation from change management systems, electronic mail, or contracts that identifies a review to determine whether additional mitigation is necessary and has been implemented prior to connecting the TCA managed by a party other than the Responsible Entity. 3. Examples of evidence for Section 5.3.1 may include, but are not limited to, documented process(es) of the method(s) used to detect malicious code such as results of scan settings for Removable Media, or implementation of on-demand scanning. Examples of evidence for Section 5.3.2 may include, but are not limited to, documented process(es) for the method(s) used for mitigating the threat of detected malicious code on Removable Media, such as logs from the method(s) used to detect malicious code that show the results of scanning and the mitigation of detected malicious code on Removable Media or documented confirmation by the entity that the Removable Media was deemed to be free of malicious code"
+                  }
+                ]
+              },
+              {
+                "id": "cip-003-10-r2-att1-s6",
+                "class": "NERC-CIP-Attachment-Section",
+                "title": "Vendor Electronic Remote Access Security Controls",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "Attachment 1 Section 6"
+                  },
+                  {
+                    "name": "source",
+                    "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                    "value": "Attachment 1"
+                  }
+                ],
+                "parts": [
+                  {
+                    "id": "cip-003-10-r2-att1-s6_smt",
+                    "name": "statement",
+                    "prose": "For assets containing low impact BES Cyber System(s) identified pursuant to CIP-002, that allow vendor electronic remote access, the Responsible Entity shall implement a process to mitigate risks associated with vendor electronic remote access, where such access has been established under Section 3.1. These processes shall include:",
+                    "parts": [
+                      {
+                        "id": "cip-003-10-r2-att1-s6_smt.6-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "6.1"
+                          }
+                        ],
+                        "prose": "One or more method(s) for determining vendor electronic remote access;"
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s6_smt.6-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "6.2"
+                          }
+                        ],
+                        "prose": "One or more method(s) for disabling vendor electronic remote access; and"
+                      },
+                      {
+                        "id": "cip-003-10-r2-att1-s6_smt.6-3",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "6.3"
+                          }
+                        ],
+                        "prose": "One or more method(s) for detecting known or suspected inbound and outbound malicious communications for vendor electronic remote access. Page 18 of 22"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-003-10-r2-att1-s6_measure",
+                    "name": "assessment-objective",
+                    "props": [
+                      {
+                        "name": "source",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Attachment 2"
+                      }
+                    ],
+                    "title": "Vendor Electronic Remote Access Security Controls",
+                    "prose": "Examples of evidence showing the implementation of the process for Section 6 may include, but are not limited to: 1. For Section 6.1, documentation showing: * steps to preauthorize access; * alerts generated by vendor log on; * session monitoring; * security information management logging alerts; * time-of-need session initiation; * session recording; * system logs; or * other operational, procedural, or technical controls. 2. For Section 6.2, documentation showing: * disabling vendor electronic remote access user or system accounts; * disabling inbound and/or outbound hardware or software ports, services, or access permissions on applications, firewall, IDS/IPS, router, switch, VPN, Remote Desktop, remote control, or other hardware or software used for providing vendor electronic remote access; * disabling communications protocols (such as IP) used for systems which establish and/or maintain vendor electronic remote access; Page 21 of 22 Attachment 2 * Removing physical layer connectivity (e.g., disconnect an Ethernet cable, power down equipment); * administrative control documentation listing the methods, steps, or systems used to disable vendor electronic remote access; or * other operational, procedural, or technical controls. 3. For Section 6.3, documentation showing implementation of processes or technologies which have the ability to detect malicious communications such as: * Anti-malware technologies; * Intrusion Detection System (IDS)/Intrusion Prevention System (IPS); * Automated or manual log reviews; * alerting; or * other operational, procedural, or technical controls. Page 22 of 22"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cip-003-10-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-003-10-r3_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall identify a CIP Senior Manager by name and document any change within 30 calendar days of the change."
+              },
+              {
+                "id": "cip-003-10-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "An example of evidence may include, but is not limited to, a dated and approved document from a high level official designating the name of the individual identified as the CIP Senior Manager."
+              }
+            ]
+          },
+          {
+            "id": "cip-003-10-r4",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R4",
+            "props": [
+              {
+                "name": "label",
+                "value": "R4"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-003-10-r4_smt",
+                "name": "statement",
+                "prose": "The Responsible Entity shall implement a documented process to delegate authority, unless no delegations are used. Where allowed by the CIP Standards, the CIP Senior Manager may delegate authority for specific actions to a delegate or delegates. These delegations shall be documented, including the name or title of the delegate, the specific actions delegated, and the date of the delegation; approved by the CIP Senior Manager; and updated within 30 days of any change to the delegation. Delegation changes do not need to be reinstated with a change to the delegator."
+              },
+              {
+                "id": "cip-003-10-r4_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M4"
+                  }
+                ],
+                "prose": "An example of evidence may include, but is not limited to, a dated document, approved by the CIP Senior Manager, listing individuals (by name or title) who are delegated the authority to approve or authorize specifically identified items."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "ad4770df-a53a-515d-a662-65568658a60a",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "0a1be556b902474dc2f80441265a8e2c9f820f58cff86af70b0d952037347462"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-003-10.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "2c3c1390-ec32-52eb-89ba-4945a5e15112",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "39829090afff1c878164a5cbfc6bec04a2e7ad8fa008dab3070beaa87b534216"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/2016-02-virtualization-implementation-plan_clean_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "666ddf0e-96f8-554a-a6a3-11a380f3723f",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "fe0d304f3b607a070780cf11070a91c350372696e199b733dbd272eacd468551"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-003-10_2026.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "3eb5cb4f-67af-5d09-a0f4-bbcd410fcf5d",
+          "title": "Technical Rationale",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "f7165d8be2de845ce756a7e69f6f5dcc41d023f047b80697bc1c15f5b545ee6f"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2016-02/2016-02_cip-003-10_technical_rationale_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

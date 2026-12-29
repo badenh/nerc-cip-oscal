@@ -1,0 +1,640 @@
+{
+  "catalog": {
+    "uuid": "8883abda-7028-593a-ab55-fbc8cb59b8ba",
+    "metadata": {
+      "title": "NERC CIP-008-7.1 \u2014 Profile",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip"
+        },
+        {
+          "name": "resolved-from",
+          "value": "catalog-cip-008-7-1.json"
+        },
+        {
+          "name": "resolution-type",
+          "value": "profile-resolution"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-008-7-1",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Incident Reporting and Response Planning",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-008-7.1"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Subject to Future Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "07/01/2028"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-008-7-1_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To mitigate the risk to the reliable operation of the BES as the result of a Cyber Security Incident by specifying incident response requirements."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-008-7-1-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Long Term Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-008-7-1-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall document one or more Cyber Security Incident response plan(s) that collectively include each of the applicable requirement parts in CIP-008-7.1 Table R1 - Cyber Security Incident Response Plan Specifications. .",
+                "parts": [
+                  {
+                    "id": "cip-008-7-1-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated Electronic Access Control or Monitoring Systems (EACMS) Medium impact BCS and their associated EACMS Shared Cyber Infrastructure (SCI) supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "One or more processes to identify, classify, and respond to Cyber Security Incidents.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r1_smt.1-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated documentation of Cyber Security Incident response plan(s) that include the process(es) to identify, classify, and respond to Cyber Security Incidents."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "One or more processes: 1.2.1 That include criteria to evaluate and define attempts to compromise; 1.2.2 To determine if an identified Cyber Security Incident is: \u2022 A Reportable Cyber Security Incident; or \u2022 An attempt to compromise, as determined by applying the criteria from Part 1.2.1, one or more systems identified in the Applicable Systems column for this Part; and 1.2.3 To provide notification per Requirement R4.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r1_smt.1-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated documentation of Cyber Security Incident response plan(s) that provide guidance or thresholds for determining which Cyber Security Incidents are also Reportable Cyber Security Incidents or a Cyber Security Incident that is determined to be an attempt to compromise a system identified in the Applicable Systems column including justification for attempt determination criteria and documented processes for notification."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r1_smt.1-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "The roles and responsibilities of Cyber Security Incident response groups or individuals.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r1_smt.1-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated Cyber Security Incident response process(es) or procedure(s) that define roles and responsibilities (e.g., monitoring, reporting, initiating, documenting, etc.) of Cyber Security Incident response groups or individuals."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r1_smt.1-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.4"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Incident handling procedures for Cyber Security Incidents.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r1_smt.1-4_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated Cyber Security Incident response process(es) or procedure(s) that address incident handling (e.g., containment, eradication, recovery/incident resolution)."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-008-7-1-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Evidence must include each of the documented plan(s) that collectively include each of the applicable requirement parts in."
+              }
+            ]
+          },
+          {
+            "id": "cip-008-7-1-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning and Real-Time Operations"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-008-7-1-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement each of its documented Cyber Security Incident response plans to collectively include each of the applicable requirement parts in CIP-008-7.1 Table R2 - Cyber Security Incident Response Plan Implementation and Testing. .",
+                "parts": [
+                  {
+                    "id": "cip-008-7-1-r2_smt.2-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Test each Cyber Security Incident response plan(s) at least once every 15 calendar months: \u2022 By responding to an actual Reportable Cyber Security Incident; \u2022 With a paper drill or tabletop exercise of a Reportable Cyber Security Incident; or \u2022 With an operational exercise of a Reportable Cyber Security Incident.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r2_smt.2-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated evidence of a lessons- learned report that includes a summary of the test or a compilation of notes, logs, and communication resulting from the test. Types of exercises may include discussion or operations based exercises."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r2_smt.2-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Use the Cyber Security Incident response plan(s) under Requirement R1 when responding to a Reportable Cyber Security Incident, responding to a Cyber Security Incident that attempted to compromise a system identified in the Applicable Systems column for this Part, or performing an exercise of a Reportable Cyber Security Incident. Document deviations from the plan(s) taken during the response to the incident or exercise.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r2_smt.2-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, incident reports, logs, and notes that were kept during the incident response process, and follow-up documentation that describes deviations taken from the plan during the incident response or exercise."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r2_smt.2-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Retain records related to Reportable Cyber Security Incidents and Cyber Security Incidents that attempted to compromise a system identified in the Applicable Systems column for this Part as per the Cyber Security Incident response plan(s) under Requirement R1.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r2_smt.2-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated documentation, such as security logs, police reports, emails, response forms or checklists, forensic analysis results, restoration records, and post-incident review notes related to Reportable Cyber Security Incidents and a Cyber Security Incident that is determined to be an attempt to compromise a system identified in the Applicable Systems column."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-008-7-1-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Evidence must include, but is not limited to, documentation that collectively demonstrates implementation of each of the applicable requirement parts in CIP-008-7.1 Table R2 - Cyber Security Incident Response Plan Implementation and Testing."
+              }
+            ]
+          },
+          {
+            "id": "cip-008-7-1-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Assessment"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-008-7-1-r3_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall maintain each of its Cyber Security Incident response plans according to each of the applicable requirement parts in CIP-008-7.1 Table R3 - Cyber Security Incident Response Plan Review, Update, and Communication. .",
+                "parts": [
+                  {
+                    "id": "cip-008-7-1-r3_smt.3-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "No later than 90 calendar days after completion of a Cyber Security Incident response plan(s) test or actual Reportable Cyber Security Incident response: 3.1.1. Document any lessons learned or document the absence of any lessons learned; 3.1.2. Update the Cyber Security Incident response plan based on any documented lessons learned associated with the plan; and 3.1.3. Notify each person or group with a defined role in the Cyber Security Incident response plan of the updates to the Cyber Security Incident response plan based on any documented lessons learned.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r3_smt.3-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, all of the following: 1. Dated documentation of post incident(s) review meeting notes or follow-up report showing lessons learned associated with the Cyber Security Incident response plan(s) test or actual Reportable Cyber Security Incident response or dated documentation stating there were no lessons learned; 2. Dated and revised Cyber Security Incident response plan showing any changes based on the lessons learned; and 3. Evidence of plan update distribution including, but not limited to: \u2022 Emails; \u2022 USPS or other mail service; \u2022 Electronic distribution system; or \u2022 Training sign-in sheets."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r3_smt.3-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS"
+                      }
+                    ],
+                    "prose": "No later than 60 calendar days after a change to the roles or responsibilities,",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r3_smt.3-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to:"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-008-7-1-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "Evidence must include, but is not limited to, documentation that collectively demonstrates maintenance of each Cyber Security Incident response plan according to the applicable requirement parts in CIP-008-7.1 Table R3 - Cyber Security Incident Response Plan Review, Update, and Communication. Review, Update, and Communication."
+              }
+            ]
+          },
+          {
+            "id": "cip-008-7-1-r4",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R4",
+            "props": [
+              {
+                "name": "label",
+                "value": "R4"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Assessment"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-008-7-1-r4_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall notify the Electricity Information Sharing and Analysis Center (E-ISAC) and, if subject to the jurisdiction of the United States, the United States Cybersecurity & Infrastructure Security Agency (CISA), or their successors, of a Reportable Cyber Security Incident and a Cyber Security Incident that was an attempt to compromise, as determined by applying the criteria from Requirement R1, Part 1.2.1, a system identified in the Applicable Systems column, unless prohibited by law, in accordance with each of the applicable requirement parts in CIP-008-7.1 Table R4 - Notifications and Reporting for Cyber Security Incidents. .",
+                "parts": [
+                  {
+                    "id": "cip-008-7-1-r4_smt.4-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Initial notifications and updates shall include the following attributes, at a minimum, to the extent known: 4.1.1 The functional impact; 4.1.2 The attack vector used; and 4.1.3 The level of intrusion that was achieved or attempted.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r4_smt.4-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated documentation of initial notifications and updates to the E- ISAC and CISA, or their successors."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r4_smt.4-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "After the Responsible Entity\u2019s determination made pursuant to documented process(es) in Requirement R1, Part 1.2, provide initial notification within the following timelines: \u2022 One hour after the determination of a Reportable Cyber Security Incident. \u2022 By the end of the next calendar day after determination that a Cyber Security Incident was an attempt to compromise a system identified in the Applicable Systems column for this Part.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r4_smt.4-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated documentation of notices to the E-ISAC and CISA, or their successors."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r4_smt.4-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated EACMS Medium impact BCS and their associated EACMS SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Provide updates, if any, within seven calendar days of determination of new or changed attribute information required in Part 4.1.",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r4_smt.4-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated documentation of submissions to the E-ISAC and CISA, or their successors."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r4_smt.7-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "7.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "4/16/2025"
+                      }
+                    ],
+                    "prose": "Approved by the Standards Committee",
+                    "parts": [
+                      {
+                        "id": "cip-008-7-1-r4_smt.7-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Errata"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-008-7-1-r4_smt.7-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "7.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "3/19/2026"
+                      }
+                    ],
+                    "prose": "FERC order issued approving CIP-008-7.1. Docket No. RM24-8-000"
+                  }
+                ]
+              },
+              {
+                "id": "cip-008-7-1-r4_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M4"
+                  }
+                ],
+                "prose": "Evidence must include, but is not limited to, documentation that collectively demonstrates notification of each determined Reportable Cyber Security Incident and a Cyber Security Incident that was an attempt to compromise a system identified in the Applicable Systems column according to the applicable requirement parts in CIP-008-7.1 Table R4 - Notifications and Reporting for Cyber Security Incidents."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "7b682492-4c38-54d0-80ba-9a1a2cf00f79",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "71a2f5c33802179a39067d945e2d9c53e5c78a3f77c895678ff7b6d1e2887be4"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-008-7.1.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "2c3c1390-ec32-52eb-89ba-4945a5e15112",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "39829090afff1c878164a5cbfc6bec04a2e7ad8fa008dab3070beaa87b534216"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/2016-02-virtualization-implementation-plan_clean_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "497e23fa-ca26-5edc-b461-75197b6ed6ef",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "ec2bf7e298b49300d8ecb134c13bb07169ac71f21ded9880e1a711df01dae754"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-008-7.1_2026.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "2f5b9518-0cb1-56e3-8740-732f6ad4a532",
+          "title": "Technical Rationale",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "546100751a6d9b2a93b3748584a6f11a1e04a19d6951b22e631e9cf03085d896"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2016-02/2016-02_cip-008-7-technical-rationale_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

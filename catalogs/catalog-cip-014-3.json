@@ -1,0 +1,526 @@
+{
+  "catalog": {
+    "uuid": "41707e6b-db51-5b4d-8f7e-a5381b61ed73",
+    "metadata": {
+      "title": "NERC CIP-014-3 \u2014 Physical Security",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "CIP-014-3",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip/cip-014-3"
+        },
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-014-3.pdf"
+        },
+        {
+          "name": "source-sha256",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "7a52842db2df75c679af5edcad0a32ec4ded14c21a4a48402535c5a1f884d1bf"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-014-3",
+        "class": "NERC-CIP-Standard",
+        "title": "Physical Security",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-014-3"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Mandatory Subject to Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "06/16/2022"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-014-3_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To identify and protect Transmission stations and Transmission substations, and their associated primary control centers, that if rendered inoperable or damaged as a result of a physical attack could result in instability, uncontrolled separation, or Cascading within an Interconnection."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-014-3-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-014-3-r1_smt",
+                "name": "statement",
+                "prose": "Each Transmission Owner shall perform an initial risk assessment and subsequent risk assessments of its Transmission stations and Transmission substations (existing and planned to be in service within 24 months) that meet the criteria specified in Applicability Section 4.1.1. The initial and subsequent risk assessments shall consist of a transmission analysis or transmission analyses designed to identify the Transmission station(s) and Transmission substation(s) that if rendered inoperable or damaged could result in instability, uncontrolled separation, or Cascading within an Interconnection. [VRF: High; Time-Horizon: Long-term Planning]",
+                "parts": [
+                  {
+                    "id": "cip-014-3-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      }
+                    ],
+                    "prose": "Subsequent risk assessments shall be performed: * At least once every 30 calendar months for a Transmission Owner that has identified in its previous risk assessment (as verified according to Requirement R2) one or more Transmission stations or Transmission substations that if rendered inoperable or damaged could result in instability, uncontrolled separation, or Cascading within an Interconnection; or * At least once every 60 calendar months for a Transmission Owner that has not identified in its previous risk assessment (as verified according to Requirement R2) any Transmission stations or Transmission substations that if rendered inoperable or damaged could result in instability, uncontrolled separation, or Cascading within an Interconnection."
+                  },
+                  {
+                    "id": "cip-014-3-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      }
+                    ],
+                    "prose": "The Transmission Owner shall identify the primary control center that operationally controls each Transmission station or Transmission substation identified in the Requirement R1 risk assessment."
+                  }
+                ]
+              },
+              {
+                "id": "cip-014-3-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Examples of acceptable evidence may include, but are not limited to, dated written or electronic documentation of the risk assessment of its Transmission stations and Transmission substations (existing and planned to be in service within 24 months) that meet the criteria in Applicability Section 4.1.1 as specified in Requirement R1. Additionally, examples of acceptable evidence may include, but are not limited to, dated written or electronic documentation of the identification of the primary control center that operationally controls each Transmission station or Transmission substation identified in the Requirement R1 risk assessment as specified in Requirement R1, Part 1.2."
+              }
+            ]
+          },
+          {
+            "id": "cip-014-3-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-014-3-r2_smt",
+                "name": "statement",
+                "prose": "Each Transmission Owner shall have an unaffiliated third party verify the risk assessment performed under Requirement R1. The verification may occur concurrent with or after the risk assessment performed under Requirement R1. [VRF: Medium; Time-Horizon: Long-term Planning]",
+                "parts": [
+                  {
+                    "id": "cip-014-3-r2_smt.2-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.1"
+                      }
+                    ],
+                    "prose": "Each Transmission Owner shall select an unaffiliated verifying entity that is either: * A registered Planning Coordinator, Transmission Planner, or Reliability Coordinator; or * An entity that has transmission planning or analysis experience."
+                  },
+                  {
+                    "id": "cip-014-3-r2_smt.2-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.2"
+                      }
+                    ],
+                    "prose": "The unaffiliated third party verification shall verify the Transmission Owner's risk assessment performed under Requirement R1, which may include recommendations for the addition or deletion of a Transmission station(s) or Transmission substation(s). The Transmission Owner shall ensure the verification is completed within 90 calendar days following the completion of the Requirement R1 risk assessment."
+                  },
+                  {
+                    "id": "cip-014-3-r2_smt.2-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.3"
+                      }
+                    ],
+                    "prose": "If the unaffiliated verifying entity recommends that the Transmission Owner add a Transmission station(s) or Transmission substation(s) to, or remove a Transmission station(s) or Transmission substation(s) from, its identification under Requirement R1, the Transmission Owner shall either, within 60 calendar days of completion of the verification, for each recommended addition or removal of a Transmission station or Transmission substation: * Modify its identification under Requirement R1 consistent with the recommendation; or * Document the technical basis for not modifying the identification in accordance with the recommendation."
+                  },
+                  {
+                    "id": "cip-014-3-r2_smt.2-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.4"
+                      }
+                    ],
+                    "prose": "Each Transmission Owner shall implement procedures, such as the use of nondisclosure agreements, for protecting sensitive or confidential information made available to the unaffiliated third party verifier and to protect or exempt sensitive or confidential information developed pursuant to this Reliability Standard from public disclosure."
+                  }
+                ]
+              },
+              {
+                "id": "cip-014-3-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Examples of acceptable evidence may include, but are not limited to, dated written or electronic documentation that the Transmission Owner completed an unaffiliated third party verification of the Requirement R1 risk assessment and satisfied all of the applicable provisions of Requirement R2, including, if applicable, documenting the technical basis for not modifying the Requirement R1 identification as specified under Part 2.3. Additionally, examples of evidence may include, but are not limited to, written or electronic documentation of procedures to protect information under Part 2.4."
+              }
+            ]
+          },
+          {
+            "id": "cip-014-3-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-014-3-r3_smt",
+                "name": "statement",
+                "prose": "For a primary control center(s) identified by the Transmission Owner according to Requirement R1, Part 1.2 that a) operationally controls an identified Transmission station or Transmission substation verified according to Requirement R2, and b) is not under the operational control of the Transmission Owner: the Transmission Owner shall, within seven calendar days following completion of Requirement R2, notify the Transmission Operator that has operational control of the primary control center of such identification and the date of completion of Requirement R2. [VRF: Lower; Time- Horizon: Long-term Planning]",
+                "parts": [
+                  {
+                    "id": "cip-014-3-r3_smt.3-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.1"
+                      }
+                    ],
+                    "prose": "If a Transmission station or Transmission substation previously identified under Requirement R1 and verified according to Requirement R2 is removed from the identification during a subsequent risk assessment performed according to Requirement R1 or a verification according to Requirement R2, then the Transmission Owner shall, within seven calendar days following the verification or the subsequent risk assessment, notify the Transmission Operator that has operational control of the primary control center of the removal."
+                  }
+                ]
+              },
+              {
+                "id": "cip-014-3-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "Examples of acceptable evidence may include, but are not limited to, dated written or electronic notifications or communications that the Transmission Owner notified each Transmission Operator, as applicable, according to Requirement R3."
+              }
+            ]
+          },
+          {
+            "id": "cip-014-3-r4",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R4",
+            "props": [
+              {
+                "name": "label",
+                "value": "R4"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-014-3-r4_smt",
+                "name": "statement",
+                "prose": "Each Transmission Owner that identified a Transmission station, Transmission substation, or a primary control center in Requirement R1 and verified according to Requirement R2, and each Transmission Operator notified by a Transmission Owner according to Requirement R3, shall conduct an evaluation of the potential threats and vulnerabilities of a physical attack to each of their respective Transmission station(s), Transmission substation(s), and primary control center(s) identified in Requirement R1 and verified according to Requirement R2. The evaluation shall consider the following: [VRF: Medium; Time-Horizon: Operations Planning, Long-term Planning]",
+                "parts": [
+                  {
+                    "id": "cip-014-3-r4_smt.4-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.1"
+                      }
+                    ],
+                    "prose": "Unique characteristics of the identified and verified Transmission station(s), Transmission substation(s), and primary control center(s);"
+                  },
+                  {
+                    "id": "cip-014-3-r4_smt.4-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.2"
+                      }
+                    ],
+                    "prose": "Prior history of attack on similar facilities taking into account the frequency, geographic proximity, and severity of past physical security related events; and"
+                  },
+                  {
+                    "id": "cip-014-3-r4_smt.4-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.3"
+                      }
+                    ],
+                    "prose": "Intelligence or threat warnings received from sources such as law enforcement, the Electric Reliability Organization (ERO), the Electricity Sector Information Sharing and Analysis Center (ES-ISAC), U.S. federal and/or Canadian governmental agencies, or their successors."
+                  }
+                ]
+              },
+              {
+                "id": "cip-014-3-r4_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M4"
+                  }
+                ],
+                "prose": "Examples of evidence may include, but are not limited to, dated written or electronic documentation that the Transmission Owner or Transmission Operator conducted an evaluation of the potential threats and vulnerabilities of a physical attack to their respective Transmission station(s), Transmission substation(s) and primary control center(s) as specified in Requirement R4."
+              }
+            ]
+          },
+          {
+            "id": "cip-014-3-r5",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R5",
+            "props": [
+              {
+                "name": "label",
+                "value": "R5"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-014-3-r5_smt",
+                "name": "statement",
+                "prose": "Each Transmission Owner that identified a Transmission station, Transmission substation, or primary control center in Requirement R1 and verified according to Requirement R2, and each Transmission Operator notified by a Transmission Owner according to Requirement R3, shall develop and implement a documented physical security plan(s) that covers their respective Transmission station(s), Transmission substation(s), and primary control center(s). The physical security plan(s) shall be developed within 120 calendar days following the completion of Requirement R2 and executed according to the timeline specified in the physical security plan(s). The physical security plan(s) shall include the following attributes: [VRF: High; Time- Horizon: Long-term Planning]",
+                "parts": [
+                  {
+                    "id": "cip-014-3-r5_smt.5-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.1"
+                      }
+                    ],
+                    "prose": "Resiliency or security measures designed collectively to deter, detect, delay, assess, communicate, and respond to potential physical threats and vulnerabilities identified during the evaluation conducted in Requirement R4."
+                  },
+                  {
+                    "id": "cip-014-3-r5_smt.5-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.2"
+                      }
+                    ],
+                    "prose": "Law enforcement contact and coordination information."
+                  },
+                  {
+                    "id": "cip-014-3-r5_smt.5-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.3"
+                      }
+                    ],
+                    "prose": "A timeline for executing the physical security enhancements and modifications specified in the physical security plan."
+                  },
+                  {
+                    "id": "cip-014-3-r5_smt.5-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.4"
+                      }
+                    ],
+                    "prose": "Provisions to evaluate evolving physical threats, and their corresponding security measures, to the Transmission station(s), Transmission substation(s), or primary control center(s)."
+                  }
+                ]
+              },
+              {
+                "id": "cip-014-3-r5_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M5"
+                  }
+                ],
+                "prose": "Examples of evidence may include, but are not limited to, dated written or electronic documentation of its physical security plan(s) that covers their respective identified and verified Transmission station(s), Transmission substation(s), and primary control center(s) as specified in Requirement R5, and additional evidence demonstrating execution of the physical security plan according to the timeline specified in the physical security plan."
+              }
+            ]
+          },
+          {
+            "id": "cip-014-3-r6",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R6",
+            "props": [
+              {
+                "name": "label",
+                "value": "R6"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-014-3-r6_smt",
+                "name": "statement",
+                "prose": "Each Transmission Owner that identified a Transmission station, Transmission substation, or primary control center in Requirement R1 and verified according to Requirement R2, and each Transmission Operator notified by a Transmission Owner according to Requirement R3, shall have an unaffiliated third party review the evaluation performed under Requirement R4 and the security plan(s) developed under Requirement R5. The review may occur concurrently with or after completion of the evaluation performed under Requirement R4 and the security plan development under Requirement R5. [VRF: Medium; Time-Horizon: Long-term Planning]",
+                "parts": [
+                  {
+                    "id": "cip-014-3-r6_smt.6-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "6.1"
+                      }
+                    ],
+                    "prose": "Each Transmission Owner and Transmission Operator shall select an unaffiliated third party reviewer from the following: * An entity or organization with electric industry physical security experience and whose review staff has at least one member who holds either a Certified Protection Professional (CPP) or Physical Security Professional (PSP) certification. * An entity or organization approved by the ERO. * A governmental agency with physical security expertise. * An entity or organization with demonstrated law enforcement, government, or military physical security expertise."
+                  },
+                  {
+                    "id": "cip-014-3-r6_smt.6-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "6.2"
+                      }
+                    ],
+                    "prose": "The Transmission Owner or Transmission Operator, respectively, shall ensure that the unaffiliated third party review is completed within 90 calendar days of completing the security plan(s) developed in Requirement R5. The unaffiliated third party review may, but is not required to, include recommended changes to the evaluation performed under Requirement R4 or the security plan(s) developed under Requirement R5."
+                  },
+                  {
+                    "id": "cip-014-3-r6_smt.6-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "6.3"
+                      }
+                    ],
+                    "prose": "If the unaffiliated third party reviewer recommends changes to the evaluation performed under Requirement R4 or security plan(s) developed under Requirement R5, the Transmission Owner or Transmission Operator shall, within 60 calendar days of the completion of the unaffiliated third party review, for each recommendation: * Modify its evaluation or security plan(s) consistent with the recommendation; or * Document the reason(s) for not modifying the evaluation or security plan(s) consistent with the recommendation."
+                  },
+                  {
+                    "id": "cip-014-3-r6_smt.6-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "6.4"
+                      }
+                    ],
+                    "prose": "Each Transmission Owner and Transmission Operator shall implement procedures, such as the use of non-disclosure agreements, for protecting sensitive or confidential information made available to the unaffiliated third party reviewer and to protect or exempt sensitive or confidential information developed pursuant to this Reliability Standard from public disclosure."
+                  }
+                ]
+              },
+              {
+                "id": "cip-014-3-r6_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M6"
+                  }
+                ],
+                "prose": "Examples of evidence may include, but are not limited to, written or electronic documentation that the Transmission Owner or Transmission Operator had an unaffiliated third party review the evaluation performed under Requirement R4 and the security plan(s) developed under Requirement R5 as specified in Requirement R6 including, if applicable, documenting the reasons for not modifying the evaluation or security plan(s) in accordance with a recommendation under Part 6.3. Additionally, examples of evidence may include, but are not limited to, written or electronic documentation of procedures to protect information under Part 6.4."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "1b76bf38-6557-5cb5-b8b7-0bb7cdf8c384",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "7a52842db2df75c679af5edcad0a32ec4ded14c21a4a48402535c5a1f884d1bf"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-014-3.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "ab195a29-a93b-53fa-9694-2018910ef7da",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "ff86cda30444651cdcdc7b4b34a38d11443c2a4d39bc119f1d9d6dadae56a9dd"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-014-2_implementation_plan_2015_jan_30.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "536df142-f688-5156-bced-982c71a90039",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "081191749c86059b79771e3bef5254f89b5618d22e9cf7ebab98401c9cfa5f5e"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-014-3_2022_v1.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

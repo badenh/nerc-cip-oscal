@@ -1,0 +1,393 @@
+{
+  "catalog": {
+    "uuid": "48764467-6e3a-5496-a4e4-839fe428b3cd",
+    "metadata": {
+      "title": "NERC CIP-013-2 \u2014 Cyber Security - Supply Chain Risk Management",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "CIP-013-2",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip/cip-013-2"
+        },
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-013-2.pdf"
+        },
+        {
+          "name": "source-sha256",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "ffb4a30e2ec9e72d28c495c1cc543c25d7d4feed9f539d00c9f510125d16f6fe"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-013-2",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Supply Chain Risk Management",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-013-2"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Mandatory Subject to Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "10/01/2022"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-013-2_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To mitigate cyber security risks to the reliable operation of the Bulk Electric System (BES) by implementing security controls for supply chain risk management of BES Cyber Systems."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-013-2-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-013-2-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall develop one or more documented supply chain cyber security risk management plan(s) for high and medium impact BES Cyber Systems and their associated Electronic Access Control or Monitoring Systems (EACMS) and Physical Access Control Systems (PACS). The plan(s) shall include:",
+                "parts": [
+                  {
+                    "id": "cip-013-2-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      }
+                    ],
+                    "prose": "One or more process(es) used in planning for the procurement of BES Cyber Systems and their associated EACMS and PACS to identify and assess cyber security risk(s) to the Bulk Electric System from vendor products or services resulting from: (i) procuring and installing vendor equipment and software; and (ii) transitions from one vendor(s) to another vendor(s)."
+                  },
+                  {
+                    "id": "cip-013-2-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      }
+                    ],
+                    "prose": "One or more process(es) used in procuring BES Cyber Systems, and their associated EACMS and PACS, that address the following, as applicable:",
+                    "parts": [
+                      {
+                        "id": "cip-013-2-r1_smt.1-2-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.1"
+                          }
+                        ],
+                        "prose": "Notification by the vendor of vendor-identified incidents related to the products or services provided to the Responsible Entity that pose cyber security risk to the Responsible Entity;"
+                      },
+                      {
+                        "id": "cip-013-2-r1_smt.1-2-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.2"
+                          }
+                        ],
+                        "prose": "Coordination of responses to vendor-identified incidents related to the products or services provided to the Responsible Entity that pose cyber security risk to the Responsible Entity;"
+                      },
+                      {
+                        "id": "cip-013-2-r1_smt.1-2-3",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.3"
+                          }
+                        ],
+                        "prose": "Notification by vendors when remote or onsite access should no longer be granted to vendor representatives;"
+                      },
+                      {
+                        "id": "cip-013-2-r1_smt.1-2-4",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.4"
+                          }
+                        ],
+                        "prose": "Disclosure by vendors of known vulnerabilities related to the products or services provided to the Responsible Entity;"
+                      },
+                      {
+                        "id": "cip-013-2-r1_smt.1-2-5",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.5"
+                          }
+                        ],
+                        "prose": "Verification of software integrity and authenticity of all software and patches provided by the vendor for use in the BES Cyber System and their associated EACMS and PACS; and"
+                      },
+                      {
+                        "id": "cip-013-2-r1_smt.1-2-6",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2.6"
+                          }
+                        ],
+                        "prose": "Coordination of controls for vendor-initiated remote access."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-013-2-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Evidence shall include one or more documented supply chain cyber security risk management plan(s) as specified in the Requirement."
+              }
+            ]
+          },
+          {
+            "id": "cip-013-2-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-013-2-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement its supply chain cyber security risk management plan(s) specified in Requirement R1. Note: Implementation of the plan does not require the Responsible Entity to renegotiate or abrogate existing contracts (including amendments to master agreements and purchase orders). Additionally, the following issues are beyond the scope of Requirement R2: (1) the actual terms and conditions of a procurement contract; and (2) vendor performance and adherence to a contract."
+              },
+              {
+                "id": "cip-013-2-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Evidence shall include documentation to demonstrate implementation of the supply chain cyber security risk management plan(s), which could include, but is not limited to, correspondence, policy documents, or working documents that demonstrate use of the supply chain cyber security risk management plan."
+              }
+            ]
+          },
+          {
+            "id": "cip-013-2-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-013-2-r3_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall review and obtain CIP Senior Manager or delegate approval of its supply chain cyber security risk management plan(s) specified in Requirement R1 at least once every 15 calendar months."
+              },
+              {
+                "id": "cip-013-2-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "Evidence shall include the dated supply chain cyber security risk management plan(s) approved by the CIP Senior Manager or delegate(s) and additional evidence to demonstrate review of the supply chain cyber security risk management plan(s). Evidence may include, but is not limited to, policy documents, revision history, records of review, or workflow evidence from a document management system that indicate review of supply chain risk management plan(s) at least once every 15 calendar months; and documented approval by the CIP Senior Manager or delegate."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "a8541091-a9ce-541f-981a-eb6bb1368b12",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "ffb4a30e2ec9e72d28c495c1cc543c25d7d4feed9f539d00c9f510125d16f6fe"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-013-2.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "e7b271d0-cc02-57e9-99a0-54620108bac0",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "316e0c6d030769a67af38f87a53e38ea59ed1eeef5e4b8d93c5197c01874c30f"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2019-03/2019-03_implementation_plan_clean_10072020.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "9c02ceba-bda3-588a-9803-9d02f55aa30d",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "91c19cc2096f856b22586b0580228a1d91b8acf35094a18a6a7ae75acc9db82b"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-013-2_2022_v1.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "21f2df28-07c9-58d1-9a14-7523e2ae0aa6",
+          "title": "Compliance Guidance",
+          "props": [
+            {
+              "name": "type",
+              "value": "compliance-guidance"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "1681eba6e11e217b6044249c04eef98e1f139714d07fbdff0f99428033961c33"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/compliance-guidance/implementation/cip-013-using-independent-assessments-of-vendors-natf-1.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "72eec61c-82c9-5a9a-8954-325a67ecdfb0",
+          "title": "Technical Rationale",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "de9db5c36c39a280be835d5bb3b8b3f39cfc2844c8185bcd371e3f2dff4e55c1"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/2019-03_cip-013-2_technical_rationale_clean_10072020.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

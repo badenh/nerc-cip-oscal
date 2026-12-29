@@ -1,0 +1,330 @@
+{
+  "catalog": {
+    "uuid": "e62dd7ec-00a5-58b2-9784-1cc00dcae514",
+    "metadata": {
+      "title": "NERC CIP-015-2 \u2014 Cyber Security - Internal Network Security Monitoring",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "CIP-015-2",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip/cip-015-2"
+        },
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-015-2.pdf"
+        },
+        {
+          "name": "source-sha256",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "26ba3642477423176acd5c70d7a41120686b77c237f768f29d028307ab810e04"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-015-2",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Internal Network Security Monitoring",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-015-2"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Subject to Future Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "10/01/2029"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-015-2_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To improve the probability of detecting anomalous or unauthorized network activity in order to facilitate improved response and recovery from an attack."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-015-2-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Same Day Operations and Operations Assessment"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-015-2-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) for internal network security monitoring of network activity between Cyber Systems that are part of any Applicable Systems identified in CIP-015-2 Table R1 - Internal Network Security Monitoring. The documented process(es) shall collectively include each of the applicable requirement parts in CIP-015-2 Table R1 - Internal Network Security Monitoring: Note: 1.) Network activity to or from non-CIP devices, 2.) network activity to or from low impact BES Cyber Systems (BCS), and 3.) the network activity between discrete Electronic Security Perimeters; are all out of scope.",
+                "parts": [
+                  {
+                    "id": "cip-015-2-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BCS and their associated: 1. Electronic Access Control and Monitoring Systems (EACMS); 2. Physical Access Control Systems (PACS); and 3. Protected Cyber Asset (PCA) Medium Impact BCS with External Routable Connectivity (ERC) and their associated: 1. EACMS; 2. PACS; and 3. PCA Shared Cyber Infrastructure (SCI) supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "Implement, using a risk-based rationale, network data feed(s) to monitor network activity; including connections, devices, and network communications.",
+                    "parts": [
+                      {
+                        "id": "cip-015-2-r1_smt.1-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation detailing network data feed(s) that includes a documented risk-based rationale that describes how network data feed(s) were selected for data collection."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-015-2-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BCS and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BCS with ERC and their associated: 1. EACMS; 2. PACS; and 3. PCA SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "Implement one or more method(s) to detect anomalous network activity using the network data feed(s) from Part 1.1.",
+                    "parts": [
+                      {
+                        "id": "cip-015-2-r1_smt.1-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \u2022 Documentation of anomalous network detection events; \u2022 Documentation of configuration settings of internal network security monitoring systems; \u2022 Documentation of network communication baseline used to detect anomalous network activity; or \u2022 Documentation of other methods used to detect anomalous network activity."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-015-2-r1_smt.1-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BCS and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BCS with ERC and their associated: 1. EACMS; 2. PACS; and 3. PCA SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "Implement one or more method(s) to evaluate anomalous network activity detected in Part 1.2 to determine further action(s).",
+                    "parts": [
+                      {
+                        "id": "cip-015-2-r1_smt.1-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \u2022 Documentation of method(s) used to evaluate anomalous activity; \u2022 Documentation of actions taken in response to detected anomalies; or \u2022 Documentation of escalation process(es) that could include CIP-008 Cyber Security Incident response plan(s)."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-015-2-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Evidence must include each of the applicable documented process(es) that collectively include each of the applicable requirement parts in CIP-015-2 Table R1 - Internal Network Security Monitoring and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-015-2-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Same Day Operations and Operations Assessment"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-015-2-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement, except during CIP Exceptional Circumstances, one or more documented process(es) to retain internal network security monitoring data associated with network activity determined to be anomalous by the Responsible Entity at a minimum until the action is complete in support of Requirement R1, Part 1.3. Note: The Responsible Entity is not required to retain internal network security monitoring data that is not relevant to anomalous network activity detected in Requirement R1, Part 1.2."
+              },
+              {
+                "id": "cip-015-2-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Examples of evidence may include, but are not limited to, documentation of the internal network security monitoring data retention process(es), system configuration(s), or system-generated report(s) showing data retention with timelines sufficient to support Requirement R1, Part 1.3."
+              }
+            ]
+          },
+          {
+            "id": "cip-015-2-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Lower"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Same Day Operations and Operations Assessment"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-015-2-r3_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement, except during CIP Exceptional Circumstances, one or more documented process(es) to protect internal network security monitoring data collected in support of Requirement R1 and data retained in support of Requirement R2 to mitigate the risks of unauthorized deletion or modification."
+              },
+              {
+                "id": "cip-015-2-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "Evidence may include, but is not limited to, documentation demonstrating how internal network security monitoring data is being protected from the risk of unauthorized deletion or modification."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "c481dcbb-9fcc-5f9e-a73b-1c3fe3f9c822",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "26ba3642477423176acd5c70d7a41120686b77c237f768f29d028307ab810e04"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-015-2.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "9e79f4f9-c436-5951-969e-584df469c6c8",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "ab93a8fc7bee3a025826d89575e6d251744afceee2bbe8f0f6520ad4ddcae6d2"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2025-02/formal-posting-2/project-2025-02-implementation-plan_february-2026_clean_022426.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "0030c9f8-cb5c-5333-b2bd-f67f9c44b1b9",
+          "title": "Technical Rationale",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "48d4726694094d9d0c14eecee9926441b51d4a89bb604845336abb884a96fce2"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2025-02/formal-posting-2/project-2025-02-technical-rationale_feb-2026_clean_022426.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

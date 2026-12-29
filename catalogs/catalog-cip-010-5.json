@@ -1,0 +1,802 @@
+{
+  "catalog": {
+    "uuid": "c1579b96-6e86-538d-8fcc-19b0b3514a64",
+    "metadata": {
+      "title": "NERC CIP-010-5 \u2014 Cyber Security - Configuration Change Management and Vulnerability",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "CIP-010-5",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip/cip-010-5"
+        },
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-010-5.pdf"
+        },
+        {
+          "name": "source-sha256",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "4d811503c1992382a126a7b99941d0e2eaba4caacaca7f3a7d179a6a30b9fbfe"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-010-5",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Configuration Change Management and Vulnerability",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-010-5"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Subject to Future Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "07/01/2028"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-010-5_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To prevent and detect unauthorized changes to BES Cyber Systems (BCS) by specifying configuration change management and vulnerability assessment requirements in support of protecting BCS from compromise that could lead to misoperation or instability in the Bulk Electric System (BES)."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-010-5-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-010-5-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) to manage configuration changes, individually or by group, that collectively include each of the applicable requirement parts in CIP-010-5 Table R1 - Configuration Change Management. .",
+                "parts": [
+                  {
+                    "id": "cip-010-5-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. Electronic Access Control or Monitoring Systems (EACMS); 2. Physical Access Control Systems (PACS); and 3. Protected Cyber Asset (PCA) Medium impact BCS and their associated: 1. EACMS; 2. PACS; and 3. PCA SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "Authorize changes that affect Applicable Systems where those changes alter the behavior of one or more cyber security controls, excluding procedural and physical controls, serving one or more requirement parts in CIP-005 or CIP-007, as defined by the Responsible Entity.",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r1_smt.1-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, one or more documented process(es) that authorize changes that affect Applicable Systems where those changes alter the behavior of one or more cyber security controls, excluding procedural and physical controls, serving one or more requirement parts in CIP-005 or CIP-007, as defined by the Responsible Entity, such as: \u2022 Change records documenting the authorization. \u2022 Change records authorizing systems to automate changes to Applicable Systems. Examples of changes that may alter the behavior of one or more cyber security controls may include, but are not limited to: \u2022 Installation, removal, or update of operating system, firmware, software, or cyber security patches, including changes to VCA parent images from"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-010-5-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "H igh impact BCS"
+                      }
+                    ],
+                    "prose": "1.2.1. Prior to implementing any change from Part 1.1 in the production environment, except during a CIP Exceptional Circumstance, test the changes in a test environment that minimizes differences with the production environment or test the changes in a production environment where the test is performed in a manner that minimizes adverse effects, to ensure that required cyber security controls in CIP-005 and CIP-007 are not",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r1_smt.1-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, a list of cyber security controls tested along with successful test results and a list of differences between the production and test environments with descriptions of how any differences were accounted for, including the date of the test, or logs from systems that automatically remediate deviations in required cyber security controls in CIP-005 and CIP-007."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-010-5-r1_smt.1-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PACS Medium impact BCS and their associated: 1. EACMS; and 2. PACS SCI supporting an Applicable System in this Part. Note: Implementation does not require the Responsible Entity to renegotiate or abrogate existing contracts (including amendments to master agreements and purchase orders). Additionally, the following issues are beyond the scope of Part 1.6: (1) the actual terms and conditions of a procurement contract; and (2) vendor performance and adherence to a contract."
+                      }
+                    ],
+                    "prose": "Prior to the installation of operating systems, firmware, software, or software patches and when the method to do so is available to the Responsible Entity from the software source: 1.3.1. Verify the identity of the software source; and 1.3.2. Verify the integrity of the software obtained from the software source.",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r1_smt.1-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to a change request record that demonstrates the verification of identity of the software source and integrity of the software was performed prior to installation or a process which documents the mechanisms in place that would automatically ensure the identity of the software source and integrity of the software."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-010-5-r1_smt.1-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.4"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium impact BCS and their associated: 1. EACMS; 2. PACS; and 3. PCA SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "As a part of the changes authorized per Part 1.1, verify that the behavior(s) of the altered cyber security controls were not adversely affected.",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r1_smt.1-4_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to: \u2022 System generated evidence of automated verification of required behaviors. \u2022 Records from a verification process showing that, as a part of the change process, the required behavior(s) of the altered security controls remain effective, were corrected, or the change was reversed."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-010-5-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Evidence must include each of the applicable documented processes that collectively include each of the applicable requirement parts in CIP-010-5 Table R1 - Configuration Change Management and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-010-5-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-010-5-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) to monitor configuration changes that collectively include each of the applicable requirement parts in CIP-010-5 Table R2 - Configuration Monitoring. .",
+                "parts": [
+                  {
+                    "id": "cip-010-5-r2_smt.2-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BES Cyber Systems and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "Methods to monitor, per system capability, at least once every 35 calendar days, for unauthorized changes that affect Applicable Systems, where those changes alter the behavior of one or more cyber security controls, excluding procedural and physical controls, serving one or more requirement parts in CIP-007, as defined by the Responsible Entity; that include at least one cyber security control for each of the following: 2.1.1. Configuration on each Applicable System that affects its routable protocol network accessibility; 2.1.2. Configuration of CPU or memory sharing of VCAs on SCI; 2.1.3. Installation, removal, and update of operating system, firmware, software, and cyber security patches. 2.1.4. Configuration of malicious code protection methods;",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r2_smt.2-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, documented methods to monitor at least once every 35 calendar days. Monitoring system configuration or procedural controls demonstrating monitoring of at least one cyber security control for 2.1.1 through 2.1.7. Examples of evidence may include, but are not limited to, reports generated from automated tools or manual reviews along with records of investigation for any unauthorized changes that were detected. Note: monitoring of VCA parent images from which Applicable Systems will be instantiated is an example of an automated control for 2.1.3."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-010-5-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Evidence must include each of the applicable documented processes that collectively include each of the applicable requirement parts in CIP-010-5 Table R2 - Configuration Monitoring and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-010-5-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Long-term Planning and Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-010-5-r3_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) that collectively include each of the applicable requirement parts in CIP-010-5 Table R3- Vulnerability Assessments.",
+                "parts": [
+                  {
+                    "id": "cip-010-5-r3_smt.3-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "At least once every 15 calendar months, conduct a paper or active vulnerability assessment.",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r3_smt.3-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \u2022 A document listing the date of the assessment (performed at least once every 15 calendar months), the controls assessed for each BES Cyber System along with the method of assessment; or \u2022 A document listing the date of the assessment and the output of any tools used to perform the assessment."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-010-5-r3_smt.3-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BES Cyber Systems. SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "At least once every 36 calendar months, per system capability: 3.2.1 Perform an active vulnerability assessment in a test environment that minimizes differences with the production environment, or perform an active vulnerability assessment in a production environment where the test is performed in a manner that minimizes adverse effects; and 3.2.2 Document the results of the testing and, if a test environment was used, the differences between the test environment and the production environment, including a description of the measures used to account for any differences in operation between the test and production environments.",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r3_smt.3-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, a document listing the date of the assessment (performed at least once every 36 calendar months), the output of the tools used to perform the assessment, and a list of differences between the production and test environments with descriptions of how any differences were accounted for in conducting the assessment."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-010-5-r3_smt.3-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "Prior to becoming a new Applicable System, perform an active vulnerability assessment of the new Applicable System, except for: \u2022 Like replacements or additions with a previously assessed configuration of an existing Applicable System; or \u2022 CIP Exceptional Circumstances.",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r3_smt.3-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to: \u2022 The output of tools used to perform the assessment; or \u2022 Reports from automated assessment and remediation mechanisms (remediation VLANs, quarantine systems, 802.1x mechanisms that assess and remediate, etc.) that documents the date of the assessment performed prior to becoming a new Applicable System."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-010-5-r3_smt.3-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.4"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium impact BCS and their associated: 1. EACMS; 2. PACS; and 3. PCA SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "Document the results of the assessments conducted according to Parts 3.1, 3.2, and 3.3 and the action plan to remediate or mitigate vulnerabilities identified in the assessments including the planned date of completing the action plan and the execution status of any remediation or mitigation action items.",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r3_smt.3-4_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \u2022 Reports or logs from automated mechanisms that perform remediation of VCAs at instantiation; or \u2022 Documentation listing the results or the review or assessment, a list of action items, documented proposed dates of completion for the action plan, and records of the status of the action items (such as minutes of a status meeting, updates in a work order system, or a spreadsheet tracking the action items)."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-010-5-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "Evidence must include each of the applicable documented processes that collectively include each of the applicable requirement parts in CIP-010-5 Table R3 - Vulnerability Assessments and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-010-5-r4",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R4",
+            "props": [
+              {
+                "name": "label",
+                "value": "R4"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Long-term Planning and Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-010-5-r4_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity, for its high impact and medium impact BES Cyber Systems, associated PCA, and associated SCI, shall implement, except under CIP Exceptional Circumstances, one or more documented plan(s) for Transient Cyber Assets (TCA) and Removable Media that include the sections in Attachment 1."
+              },
+              {
+                "id": "cip-010-5-r4_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M4"
+                  }
+                ],
+                "prose": "Evidence shall include each of the documented plan(s) for TCAs and Removable Media that collectively include each of the applicable sections in Attachment 1 and additional evidence to demonstrate implementation of plan(s) for TCA and Removable Media. Additional examples of evidence per section are located in Attachment 2. If a Responsible Entity does not use TCA(s) or Removable Media, examples of evidence include, but are not limited to, a statement, policy, or other document that states the Responsible Entity does not use TCA(s) or Removable Media."
+              }
+            ],
+            "controls": [
+              {
+                "id": "cip-010-5-r4-att1-s1",
+                "class": "NERC-CIP-Attachment-Section",
+                "title": "TCA(s) Managed by the Responsible Entity.",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "Attachment 1 Section 1"
+                  },
+                  {
+                    "name": "source",
+                    "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                    "value": "Attachment 1"
+                  }
+                ],
+                "parts": [
+                  {
+                    "id": "cip-010-5-r4-att1-s1_smt",
+                    "name": "statement",
+                    "prose": "",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r4-att1-s1_smt.1-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.1"
+                          }
+                        ],
+                        "prose": "TCA Management: Responsible Entities shall manage TCA(s), individually or by group: (1) in an ongoing manner to ensure compliance with applicable requirements at all times, (2) in an on-demand manner applying the applicable requirements before connection, or (3) a combination of both (1) and (2) above."
+                      },
+                      {
+                        "id": "cip-010-5-r4-att1-s1_smt.1-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.2"
+                          }
+                        ],
+                        "prose": "TCA Authorization: For each individual or group of TCA(s), each Responsible Entity shall authorize:",
+                        "parts": [
+                          {
+                            "id": "cip-010-5-r4-att1-s1_smt.1-2.1-2-1",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "1.2.1"
+                              }
+                            ],
+                            "prose": "Users, either individually or by group or role;"
+                          },
+                          {
+                            "id": "cip-010-5-r4-att1-s1_smt.1-2.1-2-2",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "1.2.2"
+                              }
+                            ],
+                            "prose": "Locations, either individually or by group; and"
+                          },
+                          {
+                            "id": "cip-010-5-r4-att1-s1_smt.1-2.1-2-3",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "1.2.3"
+                              }
+                            ],
+                            "prose": "Uses, which shall be limited to what is necessary to perform business functions."
+                          }
+                        ]
+                      },
+                      {
+                        "id": "cip-010-5-r4-att1-s1_smt.1-3",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.3"
+                          }
+                        ],
+                        "prose": "Software Vulnerability Mitigation: Use one or a combination of the following methods to achieve the objective of mitigating the risk of vulnerabilities posed by unpatched software on the TCA (per TCA capability): * Security patching, including manual or managed updates; * System hardening; or * Other method(s) to mitigate software vulnerabilities."
+                      },
+                      {
+                        "id": "cip-010-5-r4-att1-s1_smt.1-4",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.4"
+                          }
+                        ],
+                        "prose": "Introduction of Malicious Code Mitigation: Use one or a combination of the following methods to achieve the objective of mitigating the risk of introduction of malicious code (per TCA capability): * Antivirus software, including manual or managed updates of signatures or patterns; * Application whitelisting; * Live operating system and software executable only from read only media; * System hardening; or * Other method(s) to mitigate the introduction of malicious code."
+                      },
+                      {
+                        "id": "cip-010-5-r4-att1-s1_smt.1-5",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "1.5"
+                          }
+                        ],
+                        "prose": "Unauthorized Use Mitigation: Use one or a combination of the following methods to achieve the objective of mitigating the risk of unauthorized use of TCA(s): Page 19 of 24 Attachment * Restrict physical access; * Full-disk encryption with authentication; * Multi-factor authentication; or * Other method(s) to mitigate the risk of unauthorized use."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-010-5-r4-att1-s2",
+                "class": "NERC-CIP-Attachment-Section",
+                "title": "TCA(s) Managed by a Party Other than the Responsible Entity.",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "Attachment 1 Section 2"
+                  },
+                  {
+                    "name": "source",
+                    "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                    "value": "Attachment 1"
+                  }
+                ],
+                "parts": [
+                  {
+                    "id": "cip-010-5-r4-att1-s2_smt",
+                    "name": "statement",
+                    "prose": "",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r4-att1-s2_smt.2-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "2.1"
+                          }
+                        ],
+                        "prose": "Software Vulnerabilities Mitigation: Use one or a combination of the following methods to achieve the objective of mitigating the risk of vulnerabilities posed by unpatched software on the TCA (per TCA capability): * Review of installed security patch(es); * Review of security patching process used by the party; * Review of other vulnerability mitigation performed by the party; or * Review of other method(s) to mitigate software vulnerabilities."
+                      },
+                      {
+                        "id": "cip-010-5-r4-att1-s2_smt.2-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "2.2"
+                          }
+                        ],
+                        "prose": "Introduction of malicious code mitigation: Use one or a combination of the following methods to achieve the objective of mitigating the risk of introduction of malicious code (per TCA capability): * Review of antivirus update level; * Review of antivirus update process used by the party; * Review of application whitelisting used by the party; * Review use of live operating system and software executable only from read only media; * Review of system hardening used by the party; or * Review of other method(s) to mitigate the risk of introduction of malicious code."
+                      },
+                      {
+                        "id": "cip-010-5-r4-att1-s2_smt.2-3",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "2.3"
+                          }
+                        ],
+                        "prose": "For any method used as specified in 2.1 and 2.2, Responsible Entities shall determine whether any additional mitigation actions are necessary and implement such actions prior to connecting the TCA."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-010-5-r4-att1-s3",
+                "class": "NERC-CIP-Attachment-Section",
+                "title": "Removable Media",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "Attachment 1 Section 3"
+                  },
+                  {
+                    "name": "source",
+                    "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                    "value": "Attachment 1"
+                  }
+                ],
+                "parts": [
+                  {
+                    "id": "cip-010-5-r4-att1-s3_smt",
+                    "name": "statement",
+                    "prose": "",
+                    "parts": [
+                      {
+                        "id": "cip-010-5-r4-att1-s3_smt.3-1",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "3.1"
+                          }
+                        ],
+                        "prose": "Removable Media Authorization: For each individual or group of Removable Media, each Responsible Entity shall authorize:",
+                        "parts": [
+                          {
+                            "id": "cip-010-5-r4-att1-s3_smt.3-1.3-1-1",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "3.1.1"
+                              }
+                            ],
+                            "prose": "Users, either individually or by group or role; and"
+                          },
+                          {
+                            "id": "cip-010-5-r4-att1-s3_smt.3-1.3-1-2",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "3.1.2"
+                              }
+                            ],
+                            "prose": "Locations, either individually or by group."
+                          }
+                        ]
+                      },
+                      {
+                        "id": "cip-010-5-r4-att1-s3_smt.3-2",
+                        "name": "item",
+                        "props": [
+                          {
+                            "name": "label",
+                            "value": "3.2"
+                          }
+                        ],
+                        "prose": "Malicious Code Mitigation: To achieve the objective of mitigating the threat of introducing malicious code, each Responsible Entity shall: Page 20 of 24 Attachment",
+                        "parts": [
+                          {
+                            "id": "cip-010-5-r4-att1-s3_smt.3-2.3-2-1",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "3.2.1"
+                              }
+                            ],
+                            "prose": "Use method(s) to detect malicious code on Removable Media prior to connecting ; and"
+                          },
+                          {
+                            "id": "cip-010-5-r4-att1-s3_smt.3-2.3-2-2",
+                            "name": "item",
+                            "props": [
+                              {
+                                "name": "label",
+                                "value": "3.2.2"
+                              }
+                            ],
+                            "prose": "Mitigate the threat of detected malicious code. Page 21 of 24"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "72180c32-8822-5ba7-9f43-afda6d924a0b",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "4d811503c1992382a126a7b99941d0e2eaba4caacaca7f3a7d179a6a30b9fbfe"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-010-5.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "2c3c1390-ec32-52eb-89ba-4945a5e15112",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "39829090afff1c878164a5cbfc6bec04a2e7ad8fa008dab3070beaa87b534216"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/2016-02-virtualization-implementation-plan_clean_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "dda59dd8-e841-5c3a-a880-68e6c7f616ea",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "187d931e9ee189686aa40d4c394a2e321051911bfa71518a4992818aeca6a97c"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-010-5_2026.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "9b68eacd-c97e-500b-a1d1-f718b6f05993",
+          "title": "Technical Rationale",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "3a9ba26e18db02e486a88cc9de6c91b6232dcb50550caa7b38b66a4517bab923"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2016-02/2016-02_cip-010-5_technical_rationale_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

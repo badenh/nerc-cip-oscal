@@ -1,0 +1,41 @@
+{
+  "profile": {
+    "uuid": "2361a667-9ba6-5088-ba7c-ab15f392faea",
+    "metadata": {
+      "title": "NERC CIP-011-4.1 \u2014 Profile",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "imports": [
+      {
+        "href": "../catalogs/catalog-cip-011-4-1.json",
+        "include-all": {}
+      }
+    ],
+    "merge": {
+      "as-is": true
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "profile": {
+    "uuid": "e9cde20a-d640-5b92-bf44-296177eaed97",
+    "metadata": {
+      "title": "NERC CIP \u2014 Mandatory Subject to Enforcement",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "imports": [
+      {
+        "href": "../catalogs/catalog-cip-002-5-1a.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-003-9.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-004-7.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-005-7.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-006-6.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-007-6.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-008-6.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-009-6.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-010-4.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-011-3.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-012-2.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-013-2.json",
+        "include-all": {}
+      },
+      {
+        "href": "../catalogs/catalog-cip-014-3.json",
+        "include-all": {}
+      }
+    ],
+    "merge": {
+      "as-is": true
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "catalog": {
+    "uuid": "2f0bdb26-af1f-5335-be71-ccf76db12e34",
+    "metadata": {
+      "title": "NERC CIP-012-2 \u2014 Profile",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip"
+        },
+        {
+          "name": "resolved-from",
+          "value": "catalog-cip-012-2.json"
+        },
+        {
+          "name": "resolution-type",
+          "value": "profile-resolution"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-012-2",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Communications between Control Centers",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-012-2"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Mandatory Subject to Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "07/01/2026"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-012-2_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To protect the confidentiality, integrity, and availability of Real-time Assessment and Real-time monitoring data transmitted between Control Centers."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-012-2-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-012-2-r1_smt",
+                "name": "statement",
+                "prose": "The Responsible Entity shall implement, except under CIP Exceptional Circumstances, one or more documented plan(s) to mitigate the risks posed by unauthorized disclosure, unauthorized modification, and loss of availability, of data used in Real-time Assessment and Real-time monitoring while such data is being transmitted between any applicable Control Centers. The Responsible Entity is not required to include oral communications in its plan. The plan shall include:",
+                "parts": [
+                  {
+                    "id": "cip-012-2-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      }
+                    ],
+                    "prose": "Identification of method(s) used to mitigate the risk(s) posed by unauthorized disclosure and unauthorized modification of data used in Real-time Assessment and Real-time monitoring while such data is being transmitted between Control Centers;"
+                  },
+                  {
+                    "id": "cip-012-2-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      }
+                    ],
+                    "prose": "Identification of method(s) used to mitigate the risk(s) posed by the loss of the ability to communicate Real-time Assessment and Real-time monitoring data between Control Centers;"
+                  },
+                  {
+                    "id": "cip-012-2-r1_smt.1-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.3"
+                      }
+                    ],
+                    "prose": "Identification of method(s) used to initiate the recovery of communication links used to transmit Real-time Assessment and Real-time monitoring data between Control Centers;"
+                  },
+                  {
+                    "id": "cip-012-2-r1_smt.1-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.4"
+                      }
+                    ],
+                    "prose": "Identification of where the Responsible Entity implemented method(s) as required in Parts 1.1 and 1.2; and"
+                  },
+                  {
+                    "id": "cip-012-2-r1_smt.1-5",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.5"
+                      }
+                    ],
+                    "prose": "If the Control Centers are owned or operated by different Responsible Entities, identification of the responsibilities of each Responsible Entity for implementing method(s) as required in Parts 1.1, 1.2, and 1.3."
+                  }
+                ]
+              },
+              {
+                "id": "cip-012-2-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Examples of evidence may include, but are not limited to, documented plan(s) that meet the mitigation objective of Requirement R1 and documentation demonstrating the implementation of the plan(s). Examples of methods identified in the plan(s) may include, but are not limited to, one or more of the following for each Part: Part 1.1 * Methods of mitigation used to protect against the unauthorized disclosure and unauthorized modification of the data (e.g., data masking, encryption/decryption) while such data is being transmitted between Control Centers * Physical access restrictions to unencrypted portions of the network Part 1.2 * Identification of alternative communication paths or methods between Control Centers * Procedures explaining the use of alternative systems or methods for providing for the availability of the data * Service level agreements with carriers containing high availability provisions * Availability or uptime reports for equipment supporting the transmission of Real-time Assessment and Real-time monitoring data Part 1.3 * Contract, memorandum of understanding, meeting minutes, agreement or other information outlining the methods used for recovery * Methods for the recovery of links such as standard operating procedures, applicable sections of CIP-009 recovery plan(s), or similar technical recovery plans * Documentation of the process to restore assets and systems that provide communications * Process or procedure to contact a communications link vendor to initiate and or verify restoration of service Part 1.4 * Descriptions or logical diagrams indicating where the implemented methods reside * Identification of points within the infrastructure where the implemented methods reside * Third party Agreements detailing where the methods are implemented if such methods are implemented by the third party Part 1.5 * Contract, memorandum of understanding, meeting minutes, agreement, or other documentation outlining the responsibilities of each entity."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "47f406ca-66a8-5660-ac16-4ccc1f235a04",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "045934201de7074f9e0724c1af329047271c8ff6fa4def6779e2f51085196410"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-012-2.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "b27f0f4d-45af-591e-8a32-fd4f6870f84c",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "330e20218755e2859274c010b5d29bc10f17bf0a9f83f38d05d8ca68d3a1c208"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/2020-04-cip-012-2_implementation_plan_final_ballot_nov2023.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "a736c333-e778-5f6c-8837-d4fdd52cc49e",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "251db1dd75eaa565db8461a25e4aa0a6e56e936995e7d2d7a1fa41162186f16c"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw_cip-012-2_2024_v1.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "1630a551-e3f9-5f00-964a-57cb924a13ad",
+          "title": "Compliance Guidance",
+          "props": [
+            {
+              "name": "type",
+              "value": "compliance-guidance"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "e4d4aedfdaddca9c24801990d1e1a0f16aa52691275dd0c30e6f8e6cb37a8ada"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2020-04/2020-04-cip-012-2_technical_rationale_final_ballot_clean_nov2023.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

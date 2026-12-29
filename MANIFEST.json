@@ -1,0 +1,778 @@
+{
+  "builder": {
+    "repo": "https://github.com/badenh/nerc-cip-oscal-builder",
+    "commit": "c54bfc3396ccc41da9c5c23c1d2471aa10be9811"
+  },
+  "generated": "2026-12-29T02:45:52Z",
+  "oscalVersion": "1.1.2",
+  "source": {
+    "nerc": "https://www.nerc.com/standards/reliability-standards/cip",
+    "pdfs": {
+      "CIP-002-5.1a": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-002-5.1a.pdf",
+        "sha256": "747e1ac250b975a2adfcff032fa09614c60eb625d834df2baa4cb6b01fcbe571"
+      },
+      "CIP-002-7": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-002-7.pdf",
+        "sha256": "3ecd70c9355a088cb5d245ded46cf997e3e08a9a53a163374c2be43990def2a3"
+      },
+      "CIP-002-8": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-002-8.pdf",
+        "sha256": "2a3983d738128bf39ca933de6b910bd9747a23a5df8e47bc3f7246cc6ac3a83c"
+      },
+      "CIP-003-10": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-003-10.pdf",
+        "sha256": "0a1be556b902474dc2f80441265a8e2c9f820f58cff86af70b0d952037347462"
+      },
+      "CIP-003-11": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-003-11.pdf",
+        "sha256": "923613c248ab0679e4d63cc74b7f42e0a8982dc1e51e36f7479627358015c207"
+      },
+      "CIP-003-9": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-003-9.pdf",
+        "sha256": "b10f255cf8bf3324b81f0bde686abad4dc7d51b7e2ad6e0291e58007a59b84cb"
+      },
+      "CIP-004-7": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-004-7.pdf",
+        "sha256": "aee6d5262bd4ecd1e98fe8c1a87cb61e931537ace4c754d556f71d702aed89fb"
+      },
+      "CIP-004-8": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-004-8.pdf",
+        "sha256": "9376de2257cf4314bc954737264a46e069d789359da8b057f2d82f479f674d27"
+      },
+      "CIP-005-7": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-005-7.pdf",
+        "sha256": "7c2ff0092259d76717bf720b64f0cd38f123e55967ffa0e0560bf033f1452425"
+      },
+      "CIP-005-8": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-005-8.pdf",
+        "sha256": "a636dba5808b2dc2567067722891fc238be9f4a265fd04a4a1524b4e0ad04143"
+      },
+      "CIP-006-6": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-006-6.pdf",
+        "sha256": "5515b5e7e5176a1d75060f1737ef166690526c38dc2840e31af5be65ca670716"
+      },
+      "CIP-006-7.1": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-006-7.1.pdf",
+        "sha256": "8b9a964ddcbc4ba9cc12747c4590b262a937b15e9b3f7132361769466e6e25cd"
+      },
+      "CIP-007-6": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-007-6.pdf",
+        "sha256": "5b7820e758467bbdd401ef806def3b91dfd7e5d98145146c36bf8c45a566a8bd"
+      },
+      "CIP-007-7.1": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-007-7.1.pdf",
+        "sha256": "8d8165bca2bd62081d85469295475a90a78083c7b47aa5c73107a4ef861613a7"
+      },
+      "CIP-008-6": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-008-6.pdf",
+        "sha256": "74642c2e4ceb905a719e81f59913aefc7a77a9c33b0022e9cf21bdfa0ac63365"
+      },
+      "CIP-008-7.1": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-008-7.1.pdf",
+        "sha256": "71a2f5c33802179a39067d945e2d9c53e5c78a3f77c895678ff7b6d1e2887be4"
+      },
+      "CIP-009-6": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-009-6.pdf",
+        "sha256": "0661279b897af87ae99c0f5b4d71f0b7d4648143fce46f779521bdd5c1a7f0f7"
+      },
+      "CIP-009-7.1": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-009-7.1.pdf",
+        "sha256": "91c8d2192128263335f84c43a4c594fee719563cccf68562693db252315fb237"
+      },
+      "CIP-010-4": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-010-4.pdf",
+        "sha256": "2d2be70f97323738d2fcee7b481e26eb09dcb35a9a63bf24cea204e4f2309c33"
+      },
+      "CIP-010-5": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-010-5.pdf",
+        "sha256": "4d811503c1992382a126a7b99941d0e2eaba4caacaca7f3a7d179a6a30b9fbfe"
+      },
+      "CIP-011-3": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-011-3.pdf",
+        "sha256": "7eb7264737015d7330d145346ab13351331b03811fbc34829a0f6ad9fda92f8c"
+      },
+      "CIP-011-4.1": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-011-4.1.pdf",
+        "sha256": "4e03c65d0a797130ea6697718f5bf7d66f18ad92af0b44217c505778c3a5505c"
+      },
+      "CIP-012-2": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-012-2.pdf",
+        "sha256": "045934201de7074f9e0724c1af329047271c8ff6fa4def6779e2f51085196410"
+      },
+      "CIP-013-2": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-013-2.pdf",
+        "sha256": "ffb4a30e2ec9e72d28c495c1cc543c25d7d4feed9f539d00c9f510125d16f6fe"
+      },
+      "CIP-013-3": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-013-3.pdf",
+        "sha256": "fd30ffd3700c9e6cfbedbca03bb9a721268a353024c062fcbaedbb6a38f5830f"
+      },
+      "CIP-014-3": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-014-3.pdf",
+        "sha256": "7a52842db2df75c679af5edcad0a32ec4ded14c21a4a48402535c5a1f884d1bf"
+      },
+      "CIP-014-4": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-014-4.pdf",
+        "sha256": "30e8e00c60a6b45c987f1d09fd77e18d23211831833fb6dbe597bac79c611c8b"
+      },
+      "CIP-015-1": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-015-1.pdf",
+        "sha256": "52cb4f4d90ba980830a48fc5125900e87d14f25ed71f8c84cc4bc3800995ef51"
+      },
+      "CIP-015-2": {
+        "url": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-015-2.pdf",
+        "sha256": "26ba3642477423176acd5c70d7a41120686b77c237f768f29d028307ab810e04"
+      }
+    }
+  },
+  "standards": [
+    {
+      "number": "CIP-002-5.1a",
+      "title": "Cyber Security \u2014 BES Cyber System Categorization",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "12/27/2016"
+    },
+    {
+      "number": "CIP-002-7",
+      "title": "Cyber Security \u2014 BES Cyber System Categorization",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-002-8",
+      "title": "Cyber Security - BES Cyber System Categorization",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-003-10",
+      "title": "Cyber Security \u2014 Security Management Controls",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-003-11",
+      "title": "Cyber Security \u2013 Security Management Controls",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2029"
+    },
+    {
+      "number": "CIP-003-9",
+      "title": "Cyber Security \u2014 Security Management Controls",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "04/01/2026"
+    },
+    {
+      "number": "CIP-004-7",
+      "title": "Cyber Security \u2014 Personnel & Training",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "01/01/2024"
+    },
+    {
+      "number": "CIP-004-8",
+      "title": "Cyber Security \u2014 Personnel & Training ",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-005-7",
+      "title": "Cyber Security \u2014 Electronic Security Perimeter(s)",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "10/01/2022"
+    },
+    {
+      "number": "CIP-005-8",
+      "title": "Cyber Security \u2014 Electronic Security Perimeter(s) ",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-006-6",
+      "title": "Cyber Security \u2014 Physical Security of BES Cyber Systems",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "07/01/2016"
+    },
+    {
+      "number": "CIP-006-7.1",
+      "title": "Cyber Security \u2014 Physical Security of BES Cyber Systems",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-007-6",
+      "title": "Cyber Security \u2014 System Security Management",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "07/01/2016"
+    },
+    {
+      "number": "CIP-007-7.1",
+      "title": "Cyber Security \u2014 System Security Management",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-008-6",
+      "title": "Cyber Security \u2014 Incident Reporting and Response Planning",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "01/01/2021"
+    },
+    {
+      "number": "CIP-008-7.1",
+      "title": "Cyber Security \u2014 Incident Reporting and Response Planning",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-009-6",
+      "title": "Cyber Security \u2014 Recovery Plans for BES Cyber Systems",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "07/01/2016"
+    },
+    {
+      "number": "CIP-009-7.1",
+      "title": "Cyber Security \u2014 Recovery Plans for BES Cyber Systems",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-010-4",
+      "title": "Cyber Security \u2014 Configuration Change Management and Vulnerability Assessments",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "10/01/2022"
+    },
+    {
+      "number": "CIP-010-5",
+      "title": "Cyber Security \u2014 Configuration Change Management and Vulnerability Assessments",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-011-3",
+      "title": "Cyber Security \u2014 Information Protection",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "01/01/2024"
+    },
+    {
+      "number": "CIP-011-4.1",
+      "title": "Cyber Security \u2014 Information Protection",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-012-2",
+      "title": "Cyber Security \u2013 Communications between Control Centers",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "07/01/2026"
+    },
+    {
+      "number": "CIP-013-2",
+      "title": "Cyber Security - Supply Chain Risk Management",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "10/01/2022"
+    },
+    {
+      "number": "CIP-013-3",
+      "title": "Cyber Security - Supply Chain Risk Management ",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "07/01/2028"
+    },
+    {
+      "number": "CIP-014-3",
+      "title": "Physical Security",
+      "status": "Mandatory Subject to Enforcement",
+      "effectiveDate": "06/16/2022"
+    },
+    {
+      "number": "CIP-014-4",
+      "title": "Physical Security",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "10/01/2028"
+    },
+    {
+      "number": "CIP-015-1",
+      "title": "Cyber Security \u2013 Internal Network Security Monitoring",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "10/01/2028"
+    },
+    {
+      "number": "CIP-015-2",
+      "title": "Cyber Security \u2013 Internal Network Security Monitoring",
+      "status": "Subject to Future Enforcement",
+      "effectiveDate": "10/01/2029"
+    }
+  ],
+  "files": {
+    "catalogs": [
+      {
+        "file": "catalogs/catalog-cip-002-5-1a.json",
+        "sha256": "bc8507fedd8d0f08850cd7155acdc63be129aeed6ad256c2680f35d07c37b9ce",
+        "size": 28550
+      },
+      {
+        "file": "catalogs/catalog-cip-002-7.json",
+        "sha256": "7847fef2a947bc7a0a3ed9c979a6e8bd7cb5fdf6d96942d9b315dafaac3d2f1e",
+        "size": 27323
+      },
+      {
+        "file": "catalogs/catalog-cip-002-8.json",
+        "sha256": "484856d60b7268d9d5f2bb0a98ed824279a66bfec0932d0bceed676a7c39b873",
+        "size": 27792
+      },
+      {
+        "file": "catalogs/catalog-cip-003-10.json",
+        "sha256": "29e123eb721a57330051aea4b63da542c377e575af0b2cd70c5d71d70b67a00e",
+        "size": 48541
+      },
+      {
+        "file": "catalogs/catalog-cip-003-11.json",
+        "sha256": "e5791159b1bdd7536c282351794f93cee824b459608ef91c1cf20d4a2bc56a8d",
+        "size": 50793
+      },
+      {
+        "file": "catalogs/catalog-cip-003-9.json",
+        "sha256": "ae22648074f381a24bc48eb037246ffd9c84bb4ebcc588012fd7486fcdde3a4c",
+        "size": 49147
+      },
+      {
+        "file": "catalogs/catalog-cip-004-7.json",
+        "sha256": "1ca63f59575537fe1aac1d6ad2cfb79045e3c9957d353220209c51e03c4a318d",
+        "size": 46492
+      },
+      {
+        "file": "catalogs/catalog-cip-004-8.json",
+        "sha256": "9f2e0a1123e83b2186c53944650ed7233eec7232ee901ec529ed8e8e14068b17",
+        "size": 45948
+      },
+      {
+        "file": "catalogs/catalog-cip-005-7.json",
+        "sha256": "c9ea67752b34da29faeff94d01e35c87ab249334939bd243eea10981f7650394",
+        "size": 27496
+      },
+      {
+        "file": "catalogs/catalog-cip-005-8.json",
+        "sha256": "77d9401bb41f4b5d0a526d3782fbd138ecc636a7ee4164759ae8926076a40012",
+        "size": 31620
+      },
+      {
+        "file": "catalogs/catalog-cip-006-6.json",
+        "sha256": "228fb0820d9d84b0a42149fc6153d2f24ac3362113d744b2017188271bfd03c6",
+        "size": 27006
+      },
+      {
+        "file": "catalogs/catalog-cip-006-7-1.json",
+        "sha256": "006ac33d6e2683524e2f191e76f3f163a052ae27c6533e9b9861c20dc62e0e92",
+        "size": 31213
+      },
+      {
+        "file": "catalogs/catalog-cip-007-6.json",
+        "sha256": "60d57299f67a31604f5dabd95e4b48af8428b6b773805bfbf1550a65d5fa92fb",
+        "size": 43331
+      },
+      {
+        "file": "catalogs/catalog-cip-007-7-1.json",
+        "sha256": "ede4e89ad99ad0a45e44cbcc0ee87e857a4114cb7c6744696b40ac585302406f",
+        "size": 45170
+      },
+      {
+        "file": "catalogs/catalog-cip-008-6.json",
+        "sha256": "9092bbba51db26d6b33f6dab7d4e2900d04f5c836ce4c0e8fa55c0d576ea9880",
+        "size": 31298
+      },
+      {
+        "file": "catalogs/catalog-cip-008-7-1.json",
+        "sha256": "a1c68b68772fa1ddabe9a08a77f508d82f89e6573f90af059cb7852afeb846e3",
+        "size": 32239
+      },
+      {
+        "file": "catalogs/catalog-cip-009-6.json",
+        "sha256": "398dca14d224a6f09353b30c114da11a65093b3d236c9f3cc310584f76b06ea8",
+        "size": 25020
+      },
+      {
+        "file": "catalogs/catalog-cip-009-7-1.json",
+        "sha256": "4863d1505a6e83a6eda9e1a9fcaa0b224f4082e54d665b83859f2ba2d94679ce",
+        "size": 26033
+      },
+      {
+        "file": "catalogs/catalog-cip-010-4.json",
+        "sha256": "2486f31d1593edc0e7f2a077aff7c61c66d54c05d9968e844d242e304c5236e8",
+        "size": 43317
+      },
+      {
+        "file": "catalogs/catalog-cip-010-5.json",
+        "sha256": "9fea1aa30801b960f97397bda504eaa4ccc0f45ed77e66a3653f4abdc13041d7",
+        "size": 42516
+      },
+      {
+        "file": "catalogs/catalog-cip-011-3.json",
+        "sha256": "e38645f2259a47672b3735ec6bfdf12727a1859e150da2d15833bded81de8ad1",
+        "size": 16295
+      },
+      {
+        "file": "catalogs/catalog-cip-011-4-1.json",
+        "sha256": "5b479c125bda9258f5cb27a1e7d0a79567369da826cbcfe7092e27e4ce7c20aa",
+        "size": 14928
+      },
+      {
+        "file": "catalogs/catalog-cip-012-2.json",
+        "sha256": "8db0069cee5ea8693b5c0df026a2bca7074c5da25de48b3076f507b248035b31",
+        "size": 12354
+      },
+      {
+        "file": "catalogs/catalog-cip-013-2.json",
+        "sha256": "4f7ef758833f99f2ada5a8bd4819cfbbe714c96ac3633faa2d9ecad417fdf01a",
+        "size": 16016
+      },
+      {
+        "file": "catalogs/catalog-cip-013-3.json",
+        "sha256": "b3844c062b69141de9aebef037fd9d65f5d76ece57f314a3f2d10b8605e339d1",
+        "size": 15169
+      },
+      {
+        "file": "catalogs/catalog-cip-014-3.json",
+        "sha256": "7df5edcb7251badeb6039c94bbdd6f7f51d6e1b730b0ba8f2d3a114b5f776de2",
+        "size": 28286
+      },
+      {
+        "file": "catalogs/catalog-cip-014-4.json",
+        "sha256": "2663ff1fb6eb0d46472212fca5ff62a5041d0a7e50eee287ba3c54564251a301",
+        "size": 49745
+      },
+      {
+        "file": "catalogs/catalog-cip-015-1.json",
+        "sha256": "f60dd8fd807b68adb7bdc9e1330d3a3750083e354e2ea2c45965f86eb5a61e15",
+        "size": 12431
+      },
+      {
+        "file": "catalogs/catalog-cip-015-2.json",
+        "sha256": "ed5d52c9c07baaf61f25733bd22ad6a6befde147c8171e9f928370ad63eab049",
+        "size": 15102
+      }
+    ],
+    "profiles": [
+      {
+        "file": "profiles/profile-cip-002-5-1a.json",
+        "sha256": "e7bb9988d5185c691a1db2682f1e27cbd2ea37d3653e1d799481c2d6af9f8bd9",
+        "size": 1033
+      },
+      {
+        "file": "profiles/profile-cip-002-7.json",
+        "sha256": "f0bce262951a474a2b8168fc281c6ddbade6f6ad65efa026e5883a063173af49",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-002-8.json",
+        "sha256": "2ea1293dfc4c7cc77d516539152b1e30cc660220a6294e80a302a11195ff984e",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-003-10.json",
+        "sha256": "af5c888e9a287f485f17af8ddff50b4f08ab0f32df66a42b6af8547987b30e91",
+        "size": 1029
+      },
+      {
+        "file": "profiles/profile-cip-003-11.json",
+        "sha256": "f8a9e616959b35f762df28465b82210b34a483555b914dd8c951738683cbcde4",
+        "size": 1029
+      },
+      {
+        "file": "profiles/profile-cip-003-9.json",
+        "sha256": "b6505c019bc39eb9c7f35c9d40c516f08b230647aecc473711ce3a434935c8f7",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-004-7.json",
+        "sha256": "e4282d324e2aaea4c3801bbb2891fcbb90579bb4f939ecf6e7e7fd36becacff6",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-004-8.json",
+        "sha256": "7986e25999f2e380cc4a7dcb0916dc7cfe0b27ade5b83dec23fa95bad593db57",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-005-7.json",
+        "sha256": "fd65a337c0742eb30071f7e54f98fc9dae5e04d30fec80677bddf3cd343b7cf9",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-005-8.json",
+        "sha256": "47137f71fdb669baf6f2bd2702fc5f4b5856532167fe4f1ddc834e04a3fc5462",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-006-6.json",
+        "sha256": "f557368f6b6bb4dd98d20a4f2b316770915708df69f25ffd6e7273e675a52ef9",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-006-7-1.json",
+        "sha256": "8396f28e80f4871d488301bbb633016e654d8e8e4979575bfbf2d25ed1a3bc27",
+        "size": 1031
+      },
+      {
+        "file": "profiles/profile-cip-007-6.json",
+        "sha256": "7742bc87c8903d964381ad0de854237c76244b0fbeb9422b638921bf978719af",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-007-7-1.json",
+        "sha256": "4176c3608d96dc0cdb56ad80d0d796f100a3e361bf38d009599c9cc842481526",
+        "size": 1031
+      },
+      {
+        "file": "profiles/profile-cip-008-6.json",
+        "sha256": "63b565d95959582eaa245e7f9f62ab34de02690859db2c305e1b8c4bbd4a7a02",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-008-7-1.json",
+        "sha256": "1fbc8a775f1aa28bac8fcd0b17d32705bf123bfc73072fb052c7365957406838",
+        "size": 1031
+      },
+      {
+        "file": "profiles/profile-cip-009-6.json",
+        "sha256": "744e7730f9166b3194fcb719fc67dbe48f40b73c3f1c7472156233d10c17fa55",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-009-7-1.json",
+        "sha256": "bc42ffa2f8c71dfc1171e524d5578f7c1658ff20d285d3619606d5f9bb26408e",
+        "size": 1031
+      },
+      {
+        "file": "profiles/profile-cip-010-4.json",
+        "sha256": "dba9ad071602dc13896f52f8e607dddbdc10506af1ba666583f1529ff9428320",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-010-5.json",
+        "sha256": "ddc7bd75d10c30c8b8f88a62f5cea5c98c743610820751fcdfc388628a27ceef",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-011-3.json",
+        "sha256": "65340adfac497d3dfcd5cfbd6fb937adac4d82c6096b58d84c648958e4c00bf9",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-011-4-1.json",
+        "sha256": "8764ca7e44b6494a1efaf59ba9651e59d659366a58edc38c2a3dcf0cbcf39405",
+        "size": 1031
+      },
+      {
+        "file": "profiles/profile-cip-012-2.json",
+        "sha256": "aea53ff638eb255e66f85b6498cf08071991bbb6f673d6cba9f8a2de88f65a40",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-013-2.json",
+        "sha256": "14b4bb4f2d4002d5f5d3c31cf71188b752ef38164ee56afb3698c72f1f016c82",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-013-3.json",
+        "sha256": "ed5be28d692924b7af4e7272ccd3300b091557b1e1aa40b2342e21d8685ab693",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-014-3.json",
+        "sha256": "484ddf43d02a52f2de8a3222620d318c879bfdb142ed2284e9187c8e3b40aa35",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-014-4.json",
+        "sha256": "f979350010ea795b82d39138aab3bd418bc455850b6676dae089ae9b65a8d057",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-015-1.json",
+        "sha256": "c23448c48f2e8439d59ca4dde0a1bb661be0d37ffe9a06beaee2e8bf8cf13f4c",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-015-2.json",
+        "sha256": "5c52ab2082f274f15116e96a6e2b721b214d76cae14a51e26b6fe7d989a2be83",
+        "size": 1027
+      },
+      {
+        "file": "profiles/profile-cip-all.json",
+        "sha256": "571017855ae5c8472b79479a5d70e76c848911f45a06ed76180bc7eb3a1e2092",
+        "size": 3789
+      },
+      {
+        "file": "profiles/profile-cip-enforced.json",
+        "sha256": "9353a260037d8fb67172c7a8a3ad6046af4ac1b625e752fb459b31d469693b6c",
+        "size": 2213
+      },
+      {
+        "file": "profiles/profile-cip-future.json",
+        "sha256": "3f2608097105b01b6e67bcedd44edc0472404c13d24ddc0c6554caa5d916d948",
+        "size": 2510
+      }
+    ],
+    "resolved": [
+      {
+        "file": "resolved/resolved-cip-002-5-1a.json",
+        "sha256": "945619f25dd48d093ea7de0c77b94416ea01fd93b8fd3959c2aa79e2e3574117",
+        "size": 27467
+      },
+      {
+        "file": "resolved/resolved-cip-002-7.json",
+        "sha256": "322d876b9e6d5baa7b4b17c6200d04880ff418eb0868d5ca2c39262cbf502f7d",
+        "size": 27018
+      },
+      {
+        "file": "resolved/resolved-cip-002-8.json",
+        "sha256": "ebd64255968c2d8f96c750bbdeeeeeda3d97c1766a590786d17a98b3fa4a2547",
+        "size": 27487
+      },
+      {
+        "file": "resolved/resolved-cip-003-10.json",
+        "sha256": "8966650bc645e11ee41be39486c79888911e43c1c23a0abe6f25cae9f5e755bb",
+        "size": 48237
+      },
+      {
+        "file": "resolved/resolved-cip-003-11.json",
+        "sha256": "e5f6e1b13f582f46002fd9b538e2288b130231090924f257b0047076657e4b50",
+        "size": 50489
+      },
+      {
+        "file": "resolved/resolved-cip-003-9.json",
+        "sha256": "40196840e6f374c90b603fc94cfcecae2e5869d43c58c0f11394ae2dcb7af624",
+        "size": 48845
+      },
+      {
+        "file": "resolved/resolved-cip-004-7.json",
+        "sha256": "447c49b4d13ca4ada2ac02377f09337121a3f9dfd8b59e2d476e15d4f4421f6c",
+        "size": 46198
+      },
+      {
+        "file": "resolved/resolved-cip-004-8.json",
+        "sha256": "570f56474865d9e4e4b00fae16f5ee700da670395133b421c3b001e308413a34",
+        "size": 45654
+      },
+      {
+        "file": "resolved/resolved-cip-005-7.json",
+        "sha256": "7cde296dbb32588abdc486bf51f9ccad1be81750031310df5cded3a88570e1aa",
+        "size": 27190
+      },
+      {
+        "file": "resolved/resolved-cip-005-8.json",
+        "sha256": "9dc6ef3015bf0144330a3ecaf5e3dc96a80ac7c590f89a3d90d0554c411136ef",
+        "size": 31314
+      },
+      {
+        "file": "resolved/resolved-cip-006-6.json",
+        "sha256": "eab467467839c8177f2247421ad38031b0b3d522193d91e3a720266b662b54ba",
+        "size": 26694
+      },
+      {
+        "file": "resolved/resolved-cip-006-7-1.json",
+        "sha256": "feade7093744044e777883b453727a2d4681a74e1833ab849f19a3b5d34ca0e1",
+        "size": 30897
+      },
+      {
+        "file": "resolved/resolved-cip-007-6.json",
+        "sha256": "4824770b82fd5aac66292953eaa9ceee5b391434365afdeb8f08e16d8cde529b",
+        "size": 43031
+      },
+      {
+        "file": "resolved/resolved-cip-007-7-1.json",
+        "sha256": "e02b31d598d925bc797bd9121e6be801ccd37f90498881371210c86c1df6d707",
+        "size": 44866
+      },
+      {
+        "file": "resolved/resolved-cip-008-6.json",
+        "sha256": "167536a6f537d7219bebc3eb17df179eac56861d8cc8f6a5bcb5c2d006ed5000",
+        "size": 30984
+      },
+      {
+        "file": "resolved/resolved-cip-008-7-1.json",
+        "sha256": "b0b530b534d65f5fe6edd2a2c557f38d26b2abe0b7857a26c79ad890616ecf06",
+        "size": 31921
+      },
+      {
+        "file": "resolved/resolved-cip-009-6.json",
+        "sha256": "002ddc73c149ceac8a26a1aa172d29b12340913f4e435f8de77363fedef64490",
+        "size": 24710
+      },
+      {
+        "file": "resolved/resolved-cip-009-7-1.json",
+        "sha256": "2a48fd3a91efc1d0244b6d5553138b4e35e4b7eefa5a40c2e9b06c28af2b6933",
+        "size": 25719
+      },
+      {
+        "file": "resolved/resolved-cip-010-4.json",
+        "sha256": "e4cda39fdb3eebdb6da8c76ab01a5bf8dcdab9eb7b8394394a03505342201b6f",
+        "size": 42994
+      },
+      {
+        "file": "resolved/resolved-cip-010-5.json",
+        "sha256": "8d9cf8ef817a2da43e745ea86085d9ab2047cba5a4b26855121d8c445e08b97e",
+        "size": 42193
+      },
+      {
+        "file": "resolved/resolved-cip-011-3.json",
+        "sha256": "7081bac5e0794dd7dd9c472014701b01ec2afcccfe0f615d9b671e9d89eaf589",
+        "size": 15999
+      },
+      {
+        "file": "resolved/resolved-cip-011-4-1.json",
+        "sha256": "645282cae61eace9f2c622f24d0df7eef11c696dd74a993ae551e5e50c59319d",
+        "size": 14628
+      },
+      {
+        "file": "resolved/resolved-cip-012-2.json",
+        "sha256": "e777ac675d21526dc34f4374f053bca0f6ebfee0c850785f0f04bdd95f8cd7b6",
+        "size": 11302
+      },
+      {
+        "file": "resolved/resolved-cip-013-2.json",
+        "sha256": "152205ecd79cb41cac844700e90b37af339bcaa93520dc311ed992f9e3567d5b",
+        "size": 15714
+      },
+      {
+        "file": "resolved/resolved-cip-013-3.json",
+        "sha256": "b36deebc5f77183cad9e911fc6de9b10da878506876ca7b86cae6dd1ae1297cc",
+        "size": 14867
+      },
+      {
+        "file": "resolved/resolved-cip-014-3.json",
+        "sha256": "5af75737cc51b5a54f1df1123da697eea60c8055315e668aeb1b62c8cda6eaeb",
+        "size": 28012
+      },
+      {
+        "file": "resolved/resolved-cip-014-4.json",
+        "sha256": "e71b29983240534e313f3b67f1b7b4161fd0540abb51d1c196fd4567e4567154",
+        "size": 49471
+      },
+      {
+        "file": "resolved/resolved-cip-015-1.json",
+        "sha256": "451c8b95820e7bdb4dec4c6820cc23361d641d3b69a647f6e6d91208c49c9aa3",
+        "size": 12121
+      },
+      {
+        "file": "resolved/resolved-cip-015-2.json",
+        "sha256": "0e482415f80174cfe19ed480e735e3549ade93063f9bedb1051dd299513a6e09",
+        "size": 14792
+      },
+      {
+        "file": "resolved/resolved-cip-all.json",
+        "sha256": "918d700ef4e0ab2375019db4f1abeded4245dfd3558f9f63d126c4f8f774d54f",
+        "size": 858973
+      },
+      {
+        "file": "resolved/resolved-cip-enforced.json",
+        "sha256": "2e5290c06e74ce2bf6a3c68792a76606c142ae0dbf22f9749b22f2a3ea40523f",
+        "size": 371495
+      },
+      {
+        "file": "resolved/resolved-cip-future.json",
+        "sha256": "5c9a286d5f6ed8a196f8d23119169d08fa62eaa2ce3c67fb1c7159c911caf77d",
+        "size": 488523
+      }
+    ]
+  }
+}

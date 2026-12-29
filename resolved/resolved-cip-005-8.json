@@ -1,0 +1,629 @@
+{
+  "catalog": {
+    "uuid": "5732ff9e-c033-5cac-a0a0-b05086c780c0",
+    "metadata": {
+      "title": "NERC CIP-005-8 \u2014 Profile",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip"
+        },
+        {
+          "name": "resolved-from",
+          "value": "catalog-cip-005-8.json"
+        },
+        {
+          "name": "resolution-type",
+          "value": "profile-resolution"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-005-8",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Electronic Security Perimeter(s)",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-005-8"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Subject to Future Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "07/01/2028"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-005-8_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To protect BES Cyber Systems (BCS) against compromise by permitting only known and controlled communication to reduce the likelihood of misoperation or instability in the Bulk Electric System (BES)."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-005-8-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning and Same Day Operations"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-005-8-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented processes that collectively include each of the applicable requirement parts in CIP-005-8 Table R1 - Electronic Security Perimeter. .",
+                "parts": [
+                  {
+                    "id": "cip-005-8-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated PCA Medium impact BCS and their associated PCA"
+                      }
+                    ],
+                    "prose": "Applicable Systems connected to a network via a routable protocol must be protected by an ESP.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r1_smt.1-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but is not limited to, a list of all ESPs with all uniquely identifiable applicable Cyber Systems connected via a routable protocol within each ESP."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS with ERC and their associated PCA Medium impact BCS with ERC and their associated PCA"
+                      }
+                    ],
+                    "prose": "Permit only needed routable protocol communications, documenting the reason, and deny all other routable protocol communications, through the ESP; excluding time sensitive communications of Protection Systems.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r1_smt.1-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation that includes the configuration of system and documented reason, such as: \u2022 Electronic Access Point (EAP) configuration; \u2022 Network infrastructure configuration (e.g., technical policies, ACL, VLAN, VXLAN, MPLS, VRF, multi-context, or multi- tenant environment); or \u2022 SCI configuration or settings (e.g., technical policies, hypervisor, fabric, back-plane, or SAN configuration)."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r1_smt.1-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "SCI supporting an Applicable System from Part 1.1. EACMS, and their supporting SCI, that control an ESP for an Applicable System in Part 1.1"
+                      }
+                    ],
+                    "prose": "Protect ESP and SCI configurations by implementing methods to permit only needed network accessibility to Management Interfaces of Applicable Systems, per system capability.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r1_smt.1-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation of the methods implemented to permit only needed network accessibility to Management Interfaces, including documented reasons such as: \u2022 Logical configuration or settings (e.g., technical Policies, ACL, VLAN, VXLAN, MPLS, VRF, multi-context, or multi-tenant environment); \u2022 Physically isolated or out-of-band network for dedicated Management Interfaces; or \u2022 SCI configuration or settings showing the isolation of the Management Interfaces (e.g., technical policies, hypervisor, fabric back-plane, or SAN configuration)."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r1_smt.1-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.4"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated PCA Medium impact BCS and their associated PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Perform authentication when establishing Dial-up Connectivity with Applicable Systems, if any, and per system capability.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r1_smt.1-4_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, configuration, settings, or documented process that describes how the Responsible Entity is providing authenticated access through each dial-up connection."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r1_smt.1-5",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.5"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS Medium impact BCS at Control Centers"
+                      }
+                    ],
+                    "prose": "Have one or more methods for detecting known or suspected malicious routable protocol communications entering or leaving an ESP.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r1_smt.1-5_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, documentation that malicious routable protocol communications detection methods (e.g., intrusion detection system, application layer firewall, etc.) are implemented."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r1_smt.1-6",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.6"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated PCA Medium impact BCS at Control Centers and their associated PCA"
+                      }
+                    ],
+                    "prose": "Protect the data traversing communication links used to span a single ESP between PSPs through the use of: \u2022 Confidentiality and integrity controls, or \u2022 Physical controls that restrict access to the cabling and other non-programmable communication components in those instances when such cabling and components are located outside of a PSP, Excluding: i. Real-time Assessment and Real-time monitoring data while being transmitted between Control Centers subject to CIP-012; and ii. Time-sensitive communication of Protection Systems.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r1_smt.1-6_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation of methods used to protect the confidentiality and integrity of the data, such as: \u2022 Configurations or settings used to enforce encryption; or \u2022 The physical access restrictions (e.g., cabling and components secured through conduit or secured cable trays)."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-005-8-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Evidence must include each of the applicable documented processes that collectively include each of the applicable requirement parts in CIP-005-8 Table R1 - Electronic Security Perimeter and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-005-8-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning and Same Day Operations"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-005-8-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented processes that collectively include the applicable requirement parts, per system capability, in CIP-005-8 Table R2 - Remote Access Management. .",
+                "parts": [
+                  {
+                    "id": "cip-005-8-r2_smt.2-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated PCA Medium impact BCS and their associated PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Permit Interactive Remote Access (IRA), if any, only through an Intermediate S ystem.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r2_smt.2-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, network diagrams, architecture documents, configuration, or settings that show all IRA is through an Intermediate System."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r2_smt.2-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Intermediate System(s) used to access an Applicable System in Part 2.1"
+                      }
+                    ],
+                    "prose": "Protect the confidentiality and integrity of IRA communications between the initiating Cyber Asset or Virtual Cyber Asset and the Intermediate System.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r2_smt.2-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, architecture documents, configuration or settings detailing where confidentiality and integrity controls (e.g., encryption) initiate and terminate."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r2_smt.2-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Intermediate System(s) used to access an Applica ble System in Part 2.1"
+                      }
+                    ],
+                    "prose": "Require multi-factor authentication to the Intermediate System for IRA communications between the initiating Cyber Asset or Virtual Cyber Asset and the Intermediate System.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r2_smt.2-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "Example of evidence may include, but are not limited to, architecture documents, configuration or settings detailing the authentication factors used. Examples of authenticators may include, but are not limited to, \u2022 Something the individual knows such as passwords or PINs. This does not include User ID;"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r2_smt.2-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.4"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated PCA Medium impact BCS and their associated PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Have one or more methods for determining active vendor remote access sessions (including IRA and system-to- system remote access).",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r2_smt.2-4_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation of the methods used to determine active vendor remote access, including IRA and system-to-system remote access, such as: \u2022 Methods for accessing logged or monitoring information to determine active vendor remote access sessions; \u2022 Methods for monitoring activity (e.g., connection tables or rule hit counters in a firewall, or user activity monitoring) or open ports (e.g., netstat or related commands to display currently active ports) to determine active system to system remote access sessions; or \u2022 Methods that control vendor initiation of remote access such as vendors calling and requesting a second factor in order to initiate remote access."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r2_smt.2-5",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.5"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated PCA"
+                      }
+                    ],
+                    "prose": "Have one or more method(s) to",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r2_smt.2-5_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include,"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r2_smt.2-6",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.6"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Intermediate System(s) used to access an Applicable System in Part 2.1"
+                      }
+                    ],
+                    "prose": "Prevent Intermediate System(s) from sharing CPU resources and memory resources with any part of a high or medium impact BCS or associated PCAs.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r2_smt.2-6_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation that includes the following: \u2022 Intermediate System architecture; or \u2022 Configuration or settings of each Intermediate System and supporting Cyber Systems."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r2_smt.2-7",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.7"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Intermediate System(s) used to access an Applicable System in Part 2.1"
+                      }
+                    ],
+                    "prose": "Routable protocol communications from an Intermediate System to a high or medium impact BCS or associated PCAs must be through an ESP.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r2_smt.2-7_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation that includes the following: \u2022 Network diagrams of Intermediate Systems architecture; or \u2022 Configuration, settings, or policy of the EAP which controls routable protocol communications of IRA through the ESP."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-005-8-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Evidence must include the documented processes that collectively address each of the applicable requirement parts in CIP- 005-8 Table R2 - Remote Access Management and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-005-8-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning and Same Day Operations"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-005-8-r3_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented processes that collectively include the applicable requirement parts in CIP-005-8 Table R3 -Vendor Remote Access Management for EACMS, PACS, and SCI. .",
+                "parts": [
+                  {
+                    "id": "cip-005-8-r3_smt.3-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "EACMS and PACS associated with high impact BCS. EACMS and PACS associated with medium impact BCS with ERC. SCI supporting an Applicable System in this Part ."
+                      }
+                    ],
+                    "prose": "Have one or more method(s) to determine authenticated vendor- initiated remote connections.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r3_smt.3-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation of the methods used to determine authenticated vendor-initiated remote connections, such as: \u2022 Methods for accessing logged or monitoring information to determine authenticated vendor- initiated remote connections."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-005-8-r3_smt.3-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "EACMS and PACS associated with high impact BCS. EACMS and PACS associated with medium impact BCS with ERC. SCI supporting an Applicable System in this Part."
+                      }
+                    ],
+                    "prose": "Have one or more method(s) to terminate authenticated vendor-initiated remote connections and control the ability to reconnect.",
+                    "parts": [
+                      {
+                        "id": "cip-005-8-r3_smt.3-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation of the methods(s) used to terminate authenticated vendor-initiated remote connections to applicable systems. Examples include terminating an active vendor-initiated shell/process/session or dropping an active vendor-initiated connection in a firewall. Methods to control the ability to reconnect, if necessary, could be: disabling an Active Directory account; disabling a security token; restricting IP addresses from vendor sources in a firewall; or physically disconnecting a network cable to prevent a reconnection."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-005-8-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "Evidence must include the documented processes that collectively address each of the applicable requirement parts in CIP- 005-8 Table R3 - Vendor Remote Access Management for EACMS, PACS, and SCI and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "8a361b6a-2d00-5e11-a21a-c460aa520be4",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "a636dba5808b2dc2567067722891fc238be9f4a265fd04a4a1524b4e0ad04143"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-005-8.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "2c3c1390-ec32-52eb-89ba-4945a5e15112",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "39829090afff1c878164a5cbfc6bec04a2e7ad8fa008dab3070beaa87b534216"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/2016-02-virtualization-implementation-plan_clean_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "11729179-8700-58de-9d83-2cc09cf813ae",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "cc1414be3387791c9f8365dc73fda8e7e937cf3040741d26e27c56061bf1be10"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-005-8_2026.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "6d785fc1-9ac1-5427-ba45-618cda715c09",
+          "title": "Technical Rationale",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "9551a14beb15f0632c642df8420224aaef6992ee2c8451a5d3fda30c50fdcd13"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2016-02/2016-02_cip-005-8_technical_rationale_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

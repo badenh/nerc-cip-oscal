@@ -1,0 +1,624 @@
+{
+  "catalog": {
+    "uuid": "10dc91d5-766f-5f80-9eb5-bf1457aa8c93",
+    "metadata": {
+      "title": "NERC CIP-006-7.1 \u2014 Cyber Security - Physical Security of BES Cyber Systems",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "CIP-006-7.1",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip/cip-006-7.1"
+        },
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-006-7.1.pdf"
+        },
+        {
+          "name": "source-sha256",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "8b9a964ddcbc4ba9cc12747c4590b262a937b15e9b3f7132361769466e6e25cd"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-006-7-1",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Physical Security of BES Cyber Systems",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-006-7.1"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Subject to Future Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "07/01/2028"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-006-7-1_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To manage physical access to Bulk Electric System (BES) Cyber Systems by specifying a physical security plan in support of protecting BES Cyber Systems (BCS) against compromise that could lead to misoperation or instability in the BES."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-006-7-1-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Long Term Planning and Same Day Operations"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-006-7-1-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented physical security plan(s) that collectively include all of the applicable requirement parts in CIP-006-7.1 Table R1 - Physical Security Plan. .",
+                "parts": [
+                  {
+                    "id": "cip-006-7-1-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Medium impact BCS without External Routable Connectivity (ERC) Physical Access Control Systems (PACS) associated with: \u2022 High impact BCS, or \u2022 Medium impact BCS with ERC SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Define operational or procedural controls to restrict physical access.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r1_smt.1-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation that operational or procedural controls exist."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Medium impact BCS with ERC and their associated: 1. Electronic Access Control or Monitoring Systems (EACMS); and 2. Protected Cyber Asset (PCA) SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Utilize at least one physical access control to allow unescorted physical access into each applicable PSP to only those individuals who have authorized unescorted physical access.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r1_smt.1-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, language in the physical security plan that describes each PSP and how unescorted physical access is controlled by one or more different methods and proof that unescorted physical access is restricted to only authorized individuals, such as a list of authorized individuals accompanied by access logs."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r1_smt.1-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Utilize two or more different physical access controls (this does not require two completely independent PACS) to collectively allow unescorted physical access into PSPs to only those individuals who have authorized unescorted physical access, per system capability.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r1_smt.1-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, language in the physical security plan that describes each PSP and how unescorted physical access is controlled by two or more different methods and proof that unescorted physical access is restricted to only authorized individuals, such as a list of authorized individuals accompanied by access logs."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r1_smt.1-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.4"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PCA Medium impact BCS with ERC and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Monitor for unauthorized access through a physical access point into a PSP.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r1_smt.1-4_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation of controls that monitor for unauthorized access through a physical access point into a PSP."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r1_smt.1-5",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.5"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PCA Medium impact BCS with ERC and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Issue an alarm or alert in response to detected unauthorized access through a physical access point into a PSP to the personnel identified in the Cyber Security Incident response plan within 15 minutes of detection.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r1_smt.1-5_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, language in the physical security plan that describes the issuance of an alarm or alert in response to unauthorized access through a physical access control into a PSP and additional evidence that the alarm or alert was issued and communicated as identified in the Cyber Security Incident Response Plan, such as manual or electronic alarm or alert logs, cell phone or pager logs, or other evidence that documents that the alarm or alert was generated and communicated."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r1_smt.1-6",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.6"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "Physical Access Control Systems (PACS) associated with: \u2022 High impact BCS, or \u2022 Medium impact BCS with ERC SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Monitor each PACS for unauthorized physical access to a PACS.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r1_smt.1-6_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, documentation of controls that monitor for unauthorized physical access to a PACS."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r1_smt.1-7",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.7"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "PACS associated with: \u2022 High impact BCS, or \u2022 Medium impact BCS with ERC SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Issue an alarm or alert in response to detected unauthorized physical access to a PACS to the personnel identified in the Cyber Security Incident response plan within 15 minutes of the detection.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r1_smt.1-7_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, language in the physical security plan that describes the issuance of an alarm or alert in response to unauthorized physical access to PACS and additional evidence that the alarm or alerts was issued and communicated as identified in the Cyber Security Incident Response Plan, such as alarm or alert logs, cell phone or pager logs, or other evidence that the alarm or alert was generated and communicated."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r1_smt.1-8",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.8"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PCA Medium impact BCS with ERC and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Log (through automated means or by personnel who control entry) entry of each individual with authorized unescorted physical access into each PSP, with information to identify the individual and date and time of entry.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r1_smt.1-8_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, language in the physical security plan that describes logging and recording of physical entry into each PSP and additional evidence to demonstrate that this logging has been implemented, such as logs of physical access into each PSP that show the individual and the date and time of entry into each PSP."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r1_smt.1-9",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.9"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PCA Medium impact BCS with ERC and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Retain physical access logs of entry of individuals with authorized unescorted physical access into each PSP for at least 90 calendar days.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r1_smt.1-9_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, dated documentation such as logs of physical access into each PSP that show the date and time of entry into each PSP."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-006-7-1-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Evidence must include each of the documented physical security plans that collectively include all of the applicable requirement parts in CIP-006-7.1 Table R1 - Physical Security Plan and additional evidence to demonstrate implementation of the plan or plans as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-006-7-1-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Same Day Operations."
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-006-7-1-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement, except during CIP Exceptional Circumstances, one or more documented visitor control program(s) that include each of the applicable requirement parts in CIP-006-7.1 Table R2 - Visitor Control Program.",
+                "parts": [
+                  {
+                    "id": "cip-006-7-1-r2_smt.2-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PCA Medium impact BCS with ERC and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Require continuous escorted access of visitors (individuals who are provided access but are not authorized for unescorted physical access) within each PSP.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r2_smt.2-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, language in a visitor control program that requires continuous escorted access of visitors within each PSP and additional evidence to demonstrate that the process was implemented, such as visitor logs."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r2_smt.2-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PCA Medium impact BCS with ERC and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Require manual or automated logging of visitor entry into and exit from each PSP that includes date and time of the initial entry and last exit, the visitor\u2019s name, and the name of an individual point of contact responsible for the visitor.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r2_smt.2-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, language in a visitor control program that requires continuous escorted access of visitors within each PSP and additional evidence to demonstrate that the process was implemented, such as dated visitor logs that include the required information."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r2_smt.2-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High impact BCS and their associated: 1. EACMS; and 2. PCA Medium impact BCS with ERC and their associated: 1. EACMS; and 2. PCA SCI supporting an Applicable System in this Part"
+                      }
+                    ],
+                    "prose": "Retain visitor logs for at least 90 calendar days.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r2_smt.2-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, documentation showing logs have been retained for at least 90 calendar days."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-006-7-1-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Evidence must include one or more documented visitor control programs that collectively include each of the applicable requirement parts in CIP-006-7.1 Table R2 - Visitor Control Program and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-006-7-1-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Long Term Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-006-7-1-r3_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented Physical Access Control System maintenance and testing program(s) that collectively include each of the applicable requirement parts in CIP-006-7.1 Table R3 - Maintenance and Testing Program. .",
+                "parts": [
+                  {
+                    "id": "cip-006-7-1-r3_smt.3-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "PACS associated with: \u2022 High impact BCS, or \u2022 Medium impact BCS with ERC Locally mounted hardware or devices at the PSP associated with: \u2022 High impact BCS, or \u2022 Medium impact BCS with ERC"
+                      }
+                    ],
+                    "prose": "Maintenance and testing of each PACS and locally mounted hardware or devices at each PSP at least once every 24 calendar months to ensure they function properly.",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r3_smt.3-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, a maintenance and testing program that provides for testing each PACS and locally mounted hardware or devices associated with each applicable each PSP at least once every 24 calendar months and additional evidence to demonstrate that this testing was done, such as dated maintenance records, or other documentation showing testing and maintenance has been performed on each applicable device or system at least once every 24 calendar months."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r3_smt.7-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "7.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "4/16/2025"
+                      }
+                    ],
+                    "prose": "Approved by the Standards Committee",
+                    "parts": [
+                      {
+                        "id": "cip-006-7-1-r3_smt.7-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Errata"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-006-7-1-r3_smt.7-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "7.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "3/19/2026"
+                      }
+                    ],
+                    "prose": "FERC order issued approving CIP-006-7.1 Docket No. RM24-8-000"
+                  }
+                ]
+              },
+              {
+                "id": "cip-006-7-1-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "Evidence must include each of the documented Physical Access Control System maintenance and testing programs that collectively include each of the applicable requirement parts in CIP-006-7.1 Table R3 - Maintenance and Testing Program and additional evidence to demonstrate implementation as described in the Measures column of the table. Part Applicable Systems Requirement Measures."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "7c5373e6-54f9-5df7-9d00-857f6b303d6d",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "8b9a964ddcbc4ba9cc12747c4590b262a937b15e9b3f7132361769466e6e25cd"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-006-7.1.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "2c3c1390-ec32-52eb-89ba-4945a5e15112",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "39829090afff1c878164a5cbfc6bec04a2e7ad8fa008dab3070beaa87b534216"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/2016-02-virtualization-implementation-plan_clean_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "180c3cb6-09ac-5d41-810b-55998fe85aaa",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "245d2eec3b871e0843ed076cc6c2454e84da05abf079afc6b58413321ec04659"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-006-7.1_2026.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "321c52b6-2d70-5a0b-93e6-d4b220ccc6db",
+          "title": "Technical Rationale",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "43eec104482435ecb23e2eac809ff3120a2f145403826c3da00909f41484836f"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/projects/2016-02/2016-02_cip-006-7_technical_rationale_04032024.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

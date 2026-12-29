@@ -1,0 +1,440 @@
+{
+  "catalog": {
+    "uuid": "3cb00c41-edea-5abf-a2ec-e210bc69bd68",
+    "metadata": {
+      "title": "NERC CIP-006-6 \u2014 Cyber Security - Physical Security of BES Cyber Systems",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "CIP-006-6",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip/cip-006-6"
+        },
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-006-6.pdf"
+        },
+        {
+          "name": "source-sha256",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "5515b5e7e5176a1d75060f1737ef166690526c38dc2840e31af5be65ca670716"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-006-6",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - Physical Security of BES Cyber Systems",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-006-6"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Mandatory Subject to Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "07/01/2016"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-006-6_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To manage physical access to Bulk Electric System (BES) Cyber Systems by specifying a physical security plan in support of protecting BES Cyber Systems against compromise that could lead to misoperation or instability in the BES."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-006-6-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Long Term Planning and Same Day Operations"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-006-6-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented physical security plan(s) that collectively include all of the applicable requirement parts in CIP-006-6 Table R1 - Physical Security Plan. .",
+                "parts": [
+                  {
+                    "id": "cip-006-6-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      }
+                    ],
+                    "prose": "Medium Impact BES Cyber Systems Define operational or procedural controls An example of evidence may include, but without External Routable Connectivity to restrict physical access. is not limited to, documentation that Physical Access Control Systems (PACS) operational or procedural controls exist. associated with: \uf0b7 High Impact BES Cyber Systems, or \uf0b7 Medium Impact BES Cyber Systems with External Routable Connectivity"
+                  },
+                  {
+                    "id": "cip-006-6-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      }
+                    ],
+                    "prose": "Medium Impact BES Cyber Systems with Utilize at least one physical access control An example of evidence may include, but External Routable Connectivity and their to allow unescorted physical access into is not limited to, language in the physical associated: each applicable Physical Security security plan that describes each Physical 1. EACMS; and Perimeter to only those individuals who Security Perimeter and how unescorted have authorized unescorted physical physical access is controlled by one or 2. PCA access. more different methods and proof that unescorted physical access is restricted to only authorized individuals, such as a list of authorized individuals accompanied by access logs. CIP-006-6 - Cyber Security - Physical Security of BES Cyber Systems CIP-006-6 Table R1 - Physical Security Plan Part Applicable Systems Requirements Measures"
+                  },
+                  {
+                    "id": "cip-006-6-r1_smt.1-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.3"
+                      }
+                    ],
+                    "prose": "High Impact BES Cyber Systems and their Where technically feasible, utilize two or An example of evidence may include, but associated: more different physical access controls is not limited to, language in the physical 1. EACMS; and (this does not require two completely security plan that describes the Physical independent physical access control Security Perimeters and how unescorted 2. PCA systems) to collectively allow unescorted physical access is controlled by two or physical access into Physical Security more different methods and proof that Perimeters to only those individuals who unescorted physical access is restricted to have authorized unescorted physical only authorized individuals, such as a list access. of authorized individuals accompanied by access logs."
+                  },
+                  {
+                    "id": "cip-006-6-r1_smt.1-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.4"
+                      }
+                    ],
+                    "prose": "High Impact BES Cyber Systems and their Monitor for unauthorized access through An example of evidence may include, but associated: a physical access point into a Physical is not limited to, documentation of 1. EACMS; and Security Perimeter. controls that monitor for unauthorized access through a physical access point into 2. PCA a Physical Security Perimeter. Medium Impact BES Cyber Systems with External Routable Connectivity and their associated: 1. EACMS; and 2. PCA CIP-006-6 - Cyber Security - Physical Security of BES Cyber Systems CIP-006-6 Table R1 - Physical Security Plan Part Applicable Systems Requirements Measures"
+                  },
+                  {
+                    "id": "cip-006-6-r1_smt.1-5",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.5"
+                      }
+                    ],
+                    "prose": "High Impact BES Cyber Systems and their Issue an alarm or alert in response to An example of evidence may include, but associated: detected unauthorized access through a is not limited to, language in the physical 1. EACMS; and physical access point into a Physical security plan that describes the issuance Security Perimeter to the personnel of an alarm or alert in response to 2. PCA identified in the BES Cyber Security unauthorized access through a physical Medium Impact BES Cyber Systems with Incident response plan within 15 minutes access control into a Physical Security External Routable Connectivity and their of detection. Perimeter and additional evidence that associated: the alarm or alert was issued and 1. EACMS; and communicated as identified in the BES 2. PCA Cyber Security Incident Response Plan, such as manual or electronic alarm or alert logs, cell phone or pager logs, or other evidence that documents that the alarm or alert was generated and communicated."
+                  },
+                  {
+                    "id": "cip-006-6-r1_smt.1-6",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.6"
+                      }
+                    ],
+                    "prose": "Physical Access Control Systems (PACS) Monitor each Physical Access Control An example of evidence may include, but associated with: System for unauthorized physical access is not limited to, documentation of \uf0b7 High Impact BES Cyber Systems, to a Physical Access Control System. controls that monitor for unauthorized or physical access to a PACS. \uf0b7 Medium Impact BES Cyber Systems with External Routable Connectivity CIP-006-6 - Cyber Security - Physical Security of BES Cyber Systems CIP-006-6 Table R1 - Physical Security Plan Part Applicable Systems Requirements Measures"
+                  },
+                  {
+                    "id": "cip-006-6-r1_smt.1-7",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.7"
+                      }
+                    ],
+                    "prose": "Physical Access Control Systems (PACS) Issue an alarm or alert in response to An example of evidence may include, but associated with: detected unauthorized physical access to is not limited to, language in the physical \uf0b7 High Impact BES Cyber Systems, a Physical Access Control System to the security plan that describes the issuance or personnel identified in the BES Cyber of an alarm or alert in response to Security Incident response plan within 15 unauthorized physical access to Physical \uf0b7 Medium Impact BES Cyber minutes of the detection. Access Control Systems and additional Systems with External Routable evidence that the alarm or alerts was Connectivity issued and communicated as identified in the BES Cyber Security Incident Response Plan, such as alarm or alert logs, cell phone or pager logs, or other evidence that the alarm or alert was generated and communicated."
+                  },
+                  {
+                    "id": "cip-006-6-r1_smt.1-8",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.8"
+                      }
+                    ],
+                    "prose": "High Impact BES Cyber Systems and their Log (through automated means or by An example of evidence may include, but associated: personnel who control entry) entry of is not limited to, language in the physical 1. EACMS; and each individual with authorized security plan that describes logging and unescorted physical access into each recording of physical entry into each 2. PCA Physical Security Perimeter, with Physical Security Perimeter and additional Medium Impact BES Cyber Systems with information to identify the individual and evidence to demonstrate that this logging External Routable Connectivity and their date and time of entry. has been implemented, such as logs of associated: physical access into Physical Security 1. EACMS; and Perimeters that show the individual and 2. PCA the date and time of entry into Physical Security Perimeter."
+                  },
+                  {
+                    "id": "cip-006-6-r1_smt.1-9",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.9"
+                      }
+                    ],
+                    "prose": "High Impact BES Cyber Systems and their Retain physical access logs of entry of An example of evidence may include, but associated: individuals with authorized unescorted is not limited to, dated documentation 1. EACMS; and physical access into each Physical Security such as logs of physical access into Perimeter for at least ninety calendar Physical Security Perimeters that show the 2. PCA days. date and time of entry into Physical Medium Impact BES Cyber Systems with Security Perimeter. External Routable Connectivity and their associated: 1. EACMS; and 2. PCA CIP-006-6 - Cyber Security - Physical Security of BES Cyber Systems CIP-006-6 Table R1 - Physical Security Plan Part Applicable Systems Requirements Measures"
+                  },
+                  {
+                    "id": "cip-006-6-r1_smt.1-10",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.10"
+                      }
+                    ],
+                    "prose": "High Impact BES Cyber Systems and Restrict physical access to cabling and other An example of evidence may include, but their associated: nonprogrammable communication is not limited to, records of the \uf0b7 PCA components used for connection between Responsible Entity's implementation of applicable Cyber Assets within the same the physical access restrictions (e.g., Electronic Security Perimeter in those cabling and components secured through Medium Impact BES Cyber Systems at instances when such cabling and components conduit or secured cable trays) Control Centers and their associated: are located outside of a Physical Security encryption, monitoring, or equally \uf0b7 PCA Perimeter. effective logical protections. Where physical access restrictions to such cabling and components are not implemented, the Responsible Entity shall document and implement one or more of the following: \uf0b7 encryption of data that transits such cabling and components; or \uf0b7 monitoring the status of the communication link composed of such cabling and components and issuing an alarm or alert in response to detected communication failures to the personnel identified in the BES Cyber Security Incident response plan within 15 minutes of detection; or \uf0b7 an equally effective logical protection. CIP-006-6 - Cyber Security - Physical Security of BES Cyber Systems"
+                  }
+                ]
+              },
+              {
+                "id": "cip-006-6-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Evidence must include each of the documented physical security plans that collectively include all of the applicable requirement parts in CIP-006-6 Table R1 - Physical Security Plan and additional evidence to demonstrate implementation of the plan or plans as described in the Measures column of the table. CIP-006-6 Table R1 - Physical Security Plan."
+              }
+            ]
+          },
+          {
+            "id": "cip-006-6-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Same Day Operations."
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-006-6-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented visitor control program(s) that include each of the applicable requirement parts in CIP-006-6 Table R2 - Visitor Control Program.",
+                "parts": [
+                  {
+                    "id": "cip-006-6-r2_smt.2-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.1"
+                      }
+                    ],
+                    "prose": "High Impact BES Cyber Systems and their Require continuous escorted access of An example of evidence may include, but is associated: visitors (individuals who are provided not limited to, language in a visitor control 1. EACMS; and access but are not authorized for program that requires continuous escorted 2. PCA unescorted physical access) within each access of visitors within Physical Security Physical Security Perimeter, except during Perimeters and additional evidence to Medium Impact BES Cyber Systems with CIP Exceptional Circumstances. demonstrate that the process was External Routable Connectivity and their implemented, such as visitor logs. associated: 1. EACMS; and 2. PCA"
+                  },
+                  {
+                    "id": "cip-006-6-r2_smt.2-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.2"
+                      }
+                    ],
+                    "prose": "High Impact BES Cyber Systems and their Require manual or automated logging of An example of evidence may include, but is associated: visitor entry into and exit from the Physical not limited to, language in a visitor control 1. EACMS; and Security Perimeter that includes date and program that requires continuous escorted 2. PCA time of the initial entry and last exit, the access of visitors within Physical Security visitor's name, and the name of an Perimeters and additional evidence to Medium Impact BES Cyber Systems with individual point of contact responsible for demonstrate that the process was External Routable Connectivity and their the visitor, except during CIP Exceptional implemented, such as dated visitor logs associated: Circumstances. that include the required information. 1. EACMS; and 2. PCA CIP-006-6 - Cyber Security - Physical Security of BES Cyber Systems CIP-006-6 Table R2 - Visitor Control Program Part Applicable Systems Requirements Measures"
+                  },
+                  {
+                    "id": "cip-006-6-r2_smt.2-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.3"
+                      }
+                    ],
+                    "prose": "High Impact BES Cyber Systems and their Retain visitor logs for at least ninety An example of evidence may include, but associated: calendar days. is not limited to, documentation showing 1. EACMS; and logs have been retained for at least ninety 2. PCA calendar days. Medium Impact BES Cyber Systems with External Routable Connectivity and their associated: 1. EACMS; and 2. PCA CIP-006-6 - Cyber Security - Physical Security of BES Cyber Systems"
+                  }
+                ]
+              },
+              {
+                "id": "cip-006-6-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Evidence must include one or more documented visitor control programs that collectively include each of the applicable requirement parts in CIP-006-6 Table R2 - Visitor Control Program and additional evidence to demonstrate implementation as described in the Measures column of the table. CIP-006-6 Table R2 - Visitor Control Program."
+              }
+            ]
+          },
+          {
+            "id": "cip-006-6-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Long Term Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-006-6-r3_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented Physical Access Control System maintenance and testing program(s) that collectively include each of the applicable requirement parts in CIP-006-6 Table R3 - Maintenance and Testing Program. .",
+                "parts": [
+                  {
+                    "id": "cip-006-6-r3_smt.3-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.1"
+                      }
+                    ],
+                    "prose": "Physical Access Control Systems (PACS) Maintenance and testing of each Physical An example of evidence may include, but associated with: Access Control System and locally mounted is not limited to, a maintenance and testing hardware or devices at the Physical program that provides for testing each \uf0b7 High Impact BES Cyber Systems, or Security Perimeter at least once every 24 Physical Access Control System and locally \uf0b7 Medium Impact BES Cyber Systems calendar months to ensure they function mounted hardware or devices associated with External Routable Connectivity properly. with each applicable Physical Security Perimeter at least once every 24 calendar Locally mounted hardware or devices at months and additional evidence to the Physical Security Perimeter associated demonstrate that this testing was done, with: such as dated maintenance records, or \uf0b7 High Impact BES Cyber Systems, or other documentation showing testing and maintenance has been performed on each \uf0b7 Medium Impact BES Cyber Systems applicable device or system at least once with External Routable Connectivity every 24 calendar months. CIP-006-6 - Cyber Security - Physical Security of BES Cyber Systems"
+                  }
+                ]
+              },
+              {
+                "id": "cip-006-6-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "Evidence must include each of the documented Physical Access Control System maintenance and testing programs that collectively include each of the applicable requirement parts in CIP-006-6 Table R3 - Maintenance and Testing Program and additional evidence to demonstrate implementation as described in the Measures column of the table. CIP-006-6 Table R3 - Physical Access Control System Maintenance and Testing Program Part Applicable Systems Requirement Measures."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "89627c27-7d5e-5ce8-a316-8c38853227f9",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "5515b5e7e5176a1d75060f1737ef166690526c38dc2840e31af5be65ca670716"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-006-6.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "5fd5631e-bbb2-59b8-a6fa-250c6ca59663",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "8ff922d280ff873abd4fc84a11c78fc83a6f85511d87b0ebdf6acbae19865895"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip_implementation_plan_clean_board.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "51b69a93-5e26-5c94-ab49-a29abc9c670b",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "2deecb506ff16f033793a61ffb6b26c2336ae1727e83346588d65572874b9fc3"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-006-6_2015_v1.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "6525c00e-4364-51cb-9c19-7f527faafe54",
+          "title": "CIP Version 5 Transition Program",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "93d6e888f19e5df9bea9850bc343ecb80d66cd2e1e73dc9ea64f67e560b11cd0"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/bes-cyber-asset-lesson-learned-final.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,826 @@
+{
+  "catalog": {
+    "uuid": "2ba98460-6603-59b6-92b8-6f9df0a65774",
+    "metadata": {
+      "title": "NERC CIP-007-6 \u2014 Profile",
+      "last-modified": "2026-12-29T02:32:33+00:00",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+          "value": "https://www.nerc.com/standards/reliability-standards/cip"
+        },
+        {
+          "name": "resolved-from",
+          "value": "catalog-cip-007-6.json"
+        },
+        {
+          "name": "resolution-type",
+          "value": "profile-resolution"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "19e52006-0f60-5c6f-87b6-dbc4954de55a",
+          "type": "organization",
+          "name": "North American Electric Reliability Corporation",
+          "short-name": "NERC",
+          "links": [
+            {
+              "href": "https://www.nerc.com/",
+              "rel": "homepage"
+            }
+          ]
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cip-007-6",
+        "class": "NERC-CIP-Standard",
+        "title": "Cyber Security - System Security Management",
+        "props": [
+          {
+            "name": "label",
+            "value": "CIP-007-6"
+          },
+          {
+            "name": "status",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "Mandatory Subject to Enforcement"
+          },
+          {
+            "name": "effective-date",
+            "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+            "value": "07/01/2016"
+          }
+        ],
+        "parts": [
+          {
+            "id": "cip-007-6_purpose",
+            "name": "overview",
+            "title": "Purpose",
+            "prose": "To manage system security by specifying select technical, operational, and procedural requirements in support of protecting BES Cyber Systems against compromise that could lead to misoperation or instability in the Bulk Electric System (BES)."
+          }
+        ],
+        "controls": [
+          {
+            "id": "cip-007-6-r1",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R1",
+            "props": [
+              {
+                "name": "label",
+                "value": "R1"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Same Day Operations."
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-007-6-r1_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) that collectively include each of the applicable requirement parts in CIP-007-6 Table R1 - Ports and Services.",
+                "parts": [
+                  {
+                    "id": "cip-007-6-r1_smt.1-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems with External Routable Connectivity and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Where technically feasible, enable only logical network accessible ports that have been determined to be needed by the Responsible Entity, including port ranges or services where needed to handle dynamic ports. If a device has no provision for disabling or restricting logical ports on the device then those ports that are open are deemed needed.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r1_smt.1-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \uf0b7 Documentation of the need for all enabled ports on all applicable Cyber Assets and Electronic Access Points, individually or by group. \uf0b7 Listings of the listening ports on the Cyber Assets, individually or by group, from either the device configuration files, command output (such as netstat), or network scans of open ports; or \uf0b7 Configuration files of host- based firewalls or other device level mechanisms that only allow needed ports and deny all others."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r1_smt.1-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "1.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. PCA; and 2. Nonprogrammable communication components located inside both a PSP and an ESP. Medium Impact BES Cyber Systems at Control Centers and their associated: 1. PCA; and 2. Nonprogrammable communication components located inside both a PSP and an ESP."
+                      }
+                    ],
+                    "prose": "Protect against the use of unnecessary physical input/output ports used for network connectivity, console commands, or Removable Media.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r1_smt.1-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, documentation showing types of protection of physical input/output ports, either logically through system configuration or physically using a port lock or signage."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-007-6-r1_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M1"
+                  }
+                ],
+                "prose": "Evidence must include the documented processes that collectively include each of the applicable requirement parts in CIP- 007-6 Table R1 - Ports and Services and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-007-6-r2",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R2",
+            "props": [
+              {
+                "name": "label",
+                "value": "R2"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-007-6-r2_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) that collectively include each of the applicable requirement parts in CIP-007-6 Table R2 - Security Patch Management. .",
+                "parts": [
+                  {
+                    "id": "cip-007-6-r2_smt.2-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "A patch management process for tracking, evaluating, and installing cyber security patches for applicable Cyber Assets. The tracking portion shall include the identification of a source or sources that the Responsible Entity tracks for the release of cyber security patches for applicable Cyber Assets that are updateable and for which a patching source exists.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r2_smt.2-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, documentation of a patch management process and documentation or lists of sources that are monitored, whether on an individual BES Cyber System or Cyber Asset basis."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r2_smt.2-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "At least once every 35 calendar days, evaluate security patches for applicability that have been released since the last evaluation from the source or sources identified in Part 2.1.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r2_smt.2-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, an evaluation conducted by, referenced by, or on behalf of a Responsible Entity of security-related patches released by the documented sources at least once every 35 calendar days."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r2_smt.2-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "For applicable patches identified in Part 2.2, within 35 calendar days of the evaluation completion, take one of the following actions: \uf0b7 Apply the applicable patches; or \uf0b7 Create a dated mitigation plan; or \uf0b7 Revise an existing mitigation plan. Mitigation plans shall include the Responsible Entity\u2019s planned actions to mitigate the vulnerabilities addressed by each security patch and a timeframe to complete these mitigations.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r2_smt.2-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \uf0b7 Records of the installation of the patch (e.g., exports from automated patch management tools that provide installation date, verification of BES Cyber System Component software revision, or registry exports that show software has been installed); or \uf0b7 A dated plan showing when and how the vulnerability will be addressed, to include documentation of the actions to be taken by the Responsible Entity to mitigate the vulnerabilities addressed by the security patch and a timeframe for the completion of these mitigations."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r2_smt.2-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "2.4"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "For each mitigation plan created or revised in Part 2.3, implement the plan within the timeframe specified in the plan, unless a revision to the plan or an extension to the timeframe specified in Part 2.3 is approved by the CIP Senior Manager or delegate.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r2_smt.2-4_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, records of implementation of mitigations."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-007-6-r2_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M2"
+                  }
+                ],
+                "prose": "Evidence must include each of the applicable documented processes that collectively include each of the applicable requirement parts in CIP-007-6 Table R2 - Security Patch Management and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-007-6-r3",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R3",
+            "props": [
+              {
+                "name": "label",
+                "value": "R3"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Same Day Operations"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-007-6-r3_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) that collectively include each of the applicable requirement parts in CIP-007-6 Table R3 - Malicious Code Prevention. .",
+                "parts": [
+                  {
+                    "id": "cip-007-6-r3_smt.3-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Deploy method(s) to deter, detect, or prevent malicious code.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r3_smt.3-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, records of the Responsible Entity\u2019s performance of these processes (e.g., through traditional antivirus, system hardening, policies, etc.)."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r3_smt.3-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Mitigate the threat of detected malicious code.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r3_smt.3-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \uf0b7 Records of response processes for malicious code detection \uf0b7 Records of the performance of these processes when malicious code is detected."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r3_smt.3-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "3.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "For those methods identified in Part 3.1 that use signatures or patterns, have a process for the update of the signatures or patterns. The process must address testing and installing the signatures or patterns.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r3_smt.3-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, documentation showing the process used for the update of signatures or patterns."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-007-6-r3_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M3"
+                  }
+                ],
+                "prose": "Evidence must include each of the documented processes that collectively include each of the applicable requirement parts in CIP-007-6 Table R3 - Malicious Code Prevention and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-007-6-r4",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R4",
+            "props": [
+              {
+                "name": "label",
+                "value": "R4"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Same Day Operations and Operations Assessment."
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-007-6-r4_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) that collectively include each of the applicable requirement parts in CIP-007-6 Table R4 - Security Event Monitoring.",
+                "parts": [
+                  {
+                    "id": "cip-007-6-r4_smt.4-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Log events at the BES Cyber System level (per BES Cyber System capability) or at the Cyber Asset level (per Cyber Asset capability) for identification of, and after-the-fact investigations of, Cyber Security Incidents that includes, as a minimum, each of the following types of events: 4.1.1. Detected successful login attempts; 4.1.2. Detected failed access attempts and failed login attempts; 4.1.3. Detected malicious code.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r4_smt.4-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, a paper or system generated listing of event types for which the BES Cyber System is capable of detecting and, for generated events, is configured to log. This listing must include the required types of events."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r4_smt.4-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems with External Routable Connectivity and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Generate alerts for security events that the Responsible Entity determines necessitates an alert, that includes, as a minimum, each of the following types of events (per Cyber Asset or BES Cyber System capability): 4.2.1. Detected malicious code from Part 4.1; and 4.2.2. Detected failure of Part 4.1 event logging.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r4_smt.4-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, paper or system- generated listing of security events that the Responsible Entity determined necessitate alerts, including paper or system generated list showing how alerts are configured."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r4_smt.4-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems at Control Centers and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Where technically feasible, retain applicable event logs identified in Part 4.1 for at least the last 90 consecutive calendar days except under CIP Exceptional Circumstances.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r4_smt.4-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation of the event log retention process and paper or system generated reports showing log retention configuration set at 90 days or greater."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r4_smt.4-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "4.4"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; and 2. PCA"
+                      }
+                    ],
+                    "prose": "Review a summarization or sampling of logged events as determined by the Responsible Entity at intervals no greater than 15 calendar days to identify undetected Cyber Security Incidents.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r4_smt.4-4_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to, documentation describing the review, any findings from the review (if any), and dated documentation showing the review occurred."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-007-6-r4_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M4"
+                  }
+                ],
+                "prose": "Evidence must include each of the documented processes that collectively include each of the applicable requirement parts in CIP-007-6 Table R4 - Security Event Monitoring and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          },
+          {
+            "id": "cip-007-6-r5",
+            "class": "NERC-CIP-Requirement",
+            "title": "Requirement R5",
+            "props": [
+              {
+                "name": "label",
+                "value": "R5"
+              },
+              {
+                "name": "violation-risk-factor",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Medium"
+              },
+              {
+                "name": "time-horizon",
+                "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                "value": "Operations Planning"
+              }
+            ],
+            "parts": [
+              {
+                "id": "cip-007-6-r5_smt",
+                "name": "statement",
+                "prose": "Each Responsible Entity shall implement one or more documented process(es) that collectively include each of the applicable requirement parts in CIP-007-6 Table R5 - System Access Controls. .",
+                "parts": [
+                  {
+                    "id": "cip-007-6-r5_smt.5-1",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.1"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems at Control Centers and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems with External Routable Connectivity and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Have a method(s) to enforce authentication of interactive user access, where technically feasible.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r5_smt.5-1_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, documentation describing how access is authenticated."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r5_smt.5-2",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.2"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Identify and inventory all known enabled default or other generic account types, either by system, by groups of systems, by location, or by system type(s).",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r5_smt.5-2_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, a listing of accounts by account types showing the enabled or generic account types in use for the BES Cyber System."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r5_smt.5-3",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.3"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems with External Routable Connectivity and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Identify individuals who have authorized access to shared accounts.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r5_smt.5-3_measure",
+                        "name": "assessment-objective",
+                        "prose": "An example of evidence may include, but is not limited to, listing of shared accounts and the individuals who have authorized access to each shared account."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r5_smt.5-4",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.4"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Change known default passwords, per Cyber Asset capability",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r5_smt.5-4_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \uf0b7 Records of a procedure that passwords are changed when new devices are in production; or \uf0b7 Documentation in system manuals or other vendor documents showing default vendor passwords were generated pseudo-randomly and are thereby unique to the device."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r5_smt.5-5",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.5"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "For password-only authentication for interactive user access, either technically or procedurally enforce the following password parameters: 5.5.1. Password length that is, at least, the lesser of eight characters or the maximum length supported by the Cyber Asset; and 5.5.2. Minimum password complexity that is the lesser of three or more different types of characters (e.g., uppercase alphabetic, lowercase alphabetic, numeric, non- alphanumeric) or the maximum complexity supported by the Cyber Asset.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r5_smt.5-5_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \uf0b7 System-generated reports or screen-shots of the system- enforced password parameters, including length and complexity; or \uf0b7 Attestations that include a reference to the documented procedures that were followed."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r5_smt.5-6",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.6"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems with External Routable Connectivity and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Where technically feasible, for password-only authentication for interactive user access, either technically or procedurally enforce password changes or an obligation to change the password at least once every 15 calendar months.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r5_smt.5-6_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \uf0b7 System-generated reports or screen-shots of the system- enforced periodicity of changing passwords; or \uf0b7 Attestations that include a reference to the documented procedures that were followed."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cip-007-6-r5_smt.5-7",
+                    "name": "item",
+                    "props": [
+                      {
+                        "name": "label",
+                        "value": "5.7"
+                      },
+                      {
+                        "name": "applicable-systems",
+                        "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+                        "value": "High Impact BES Cyber Systems and their associated: 1. EACMS; 2. PACS; and 3. PCA Medium Impact BES Cyber Systems at Control Centers and their associated: 1. EACMS; 2. PACS; and 3. PCA"
+                      }
+                    ],
+                    "prose": "Where technically feasible, either: \uf0b7 Limit the number of unsuccessful authentication attempts; or \uf0b7 Generate alerts after a threshold of unsuccessful authentication attempts.",
+                    "parts": [
+                      {
+                        "id": "cip-007-6-r5_smt.5-7_measure",
+                        "name": "assessment-objective",
+                        "prose": "Examples of evidence may include, but are not limited to: \uf0b7 Documentation of the account- lockout parameters; or \uf0b7 Rules in the alerting configuration showing how the system notified individuals after a determined number of unsuccessful login attempts."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cip-007-6-r5_measure",
+                "name": "assessment-objective",
+                "props": [
+                  {
+                    "name": "label",
+                    "value": "M5"
+                  }
+                ],
+                "prose": "Evidence must include each of the applicable documented processes that collectively include each of the applicable requirement parts in CIP-007-6 Table 5 - System Access Controls and additional evidence to demonstrate implementation as described in the Measures column of the table."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "beb7f519-62e4-5835-8064-4ad9cc08fc9e",
+          "title": "Standard",
+          "props": [
+            {
+              "name": "type",
+              "value": "standard"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "5b7820e758467bbdd401ef806def3b91dfd7e5d98145146c36bf8c45a566a8bd"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-007-6.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "5fd5631e-bbb2-59b8-a6fa-250c6ca59663",
+          "title": "Implementation Plan",
+          "props": [
+            {
+              "name": "type",
+              "value": "implementation-plan"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "8ff922d280ff873abd4fc84a11c78fc83a6f85511d87b0ebdf6acbae19865895"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip_implementation_plan_clean_board.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "573ff417-bee7-5ef2-8541-fb7379e9a871",
+          "title": "Rsaw",
+          "props": [
+            {
+              "name": "type",
+              "value": "rsaw"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "2cbb1098f0366897128b68246240b33f42c1c23a746539590e66b2a6c37ce725"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/programs/compliance/rsaws/rsaw-cip-007-6_2015_v1.docx",
+              "media-type": "application/pdf"
+            }
+          ]
+        },
+        {
+          "uuid": "6525c00e-4364-51cb-9c19-7f527faafe54",
+          "title": "CIP Version 5 Transition Program",
+          "props": [
+            {
+              "name": "type",
+              "value": "related"
+            },
+            {
+              "name": "sha256",
+              "ns": "https://www.nerc.com/standards/reliability-standards/cip",
+              "value": "93d6e888f19e5df9bea9850bc343ecb80d66cd2e1e73dc9ea64f67e560b11cd0"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "https://www.nerc.com/globalassets/standards/reliability-standards/cip/bes-cyber-asset-lesson-learned-final.pdf",
+              "media-type": "application/pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
