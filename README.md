@@ -28,8 +28,8 @@ and Reliability Standard Audit Worksheets (RSAWs).
 
 This repository provides an OSCAL 1.1.2 representation of the NERC CIP
 standards currently listed on the NERC CIP Standards page, generated
-deterministically (no LLM, no hand-editing) by the companion repository
-[nerc-cip-oscal-builder](https://github.com/badenh/nerc-cip-oscal-builder).
+deterministically (no LLM, no hand-editing) by Baden Hughes, an
+independent security & compliance engineer.
 
 ## Scope
 
@@ -160,11 +160,6 @@ inputs and outputs.
 - **Violation Severity Levels (VSLs)**: not emitted as OSCAL controls.
   They encode compliance-penalty schedules rather than security
   requirements.
-
-## Companion repository
-
-Source code, parser, and build pipeline:
-https://github.com/badenh/nerc-cip-oscal-builder
 
 ## License
 
